@@ -1,0 +1,21 @@
+﻿sample,n_frame,N,block,block_fields,shapley_r2,share_explained_pct,full_r_squared,standalone_r_squared,n_coalitions
+ALL_726,726,710,objective_biodiversity,z_iucn_vertebrates | z_iucn_threatened | z_iucn_endemic | log_core_gbif_specimen_per_km2,0.13050163859425362,18.77198937357058,0.6951934395295856,0.41788961118710666,16
+ALL_726,726,710,geography_accessibility,log_area_km2 | log_travel_time_min | log_gdp_adm2_2022 | elev_core_mean_m | log_elev_sd | abs_lat,0.1535343179622045,22.085121813879038,0.6951934395295856,0.4657734577139757,16
+ALL_726,726,710,institutional_regime,is_5a_or_whs | country_analysis | subregion_regime,0.29600861391360034,42.579316357458666,0.6951934395295856,0.6765859697099166,16
+ALL_726,726,710,commercial_infrastructure,has_cableway_core_or_gw5km | log_tourism_core | log_hotels_core | hfp2024_core_mean,0.11514886905952712,16.563572455091716,0.6951934395295856,0.3580175548655592,16
+China_ALL_427,427,415,objective_biodiversity,z_iucn_vertebrates | z_iucn_threatened | z_iucn_endemic | log_core_gbif_specimen_per_km2,0.03541073742644547,15.446851525393305,0.22924242761208158,0.0538081990251853,16
+China_ALL_427,427,415,geography_accessibility,log_area_km2 | log_travel_time_min | log_gdp_adm2_2022 | elev_core_mean_m | log_elev_sd | abs_lat,0.023369708967459074,10.194321012428258,0.22924242761208158,0.04722560942676657,16
+China_ALL_427,427,415,institutional_regime,is_5a_or_whs | country_analysis | subregion_regime,0.10646710044752182,46.443017357887534,0.22924242761208158,0.16121710926923905,16
+China_ALL_427,427,415,commercial_infrastructure,has_cableway_core_or_gw5km | log_tourism_core | log_hotels_core | hfp2024_core_mean,0.06399488077065521,27.915810104290895,0.22924242761208158,0.11793149629504374,16
+China_Wiki_157,157,150,objective_biodiversity,z_iucn_vertebrates | z_iucn_threatened | z_iucn_endemic | log_core_gbif_specimen_per_km2,0.025395624588179587,6.495452630756989,0.3909754413099299,0.050776997345391206,16
+China_Wiki_157,157,150,geography_accessibility,log_area_km2 | log_travel_time_min | log_gdp_adm2_2022 | elev_core_mean_m | log_elev_sd | abs_lat,0.08080346350707854,20.667145546623956,0.3909754413099299,0.1813752896819092,16
+China_Wiki_157,157,150,institutional_regime,is_5a_or_whs | country_analysis | subregion_regime,0.1497567239747195,38.30335825518154,0.3909754413099299,0.2432293056409971,16
+China_Wiki_157,157,150,commercial_infrastructure,has_cableway_core_or_gw5km | log_tourism_core | log_hotels_core | hfp2024_core_mean,0.13501962923995225,34.53404356743751,0.3909754413099299,0.25662195742780725,16
+North_America_162,162,160,objective_biodiversity,z_iucn_vertebrates | z_iucn_threatened | z_iucn_endemic | log_core_gbif_specimen_per_km2,0.02810924091929304,5.887009986138576,0.4774790765682144,0.06503438961825314,16
+North_America_162,162,160,geography_accessibility,log_area_km2 | log_travel_time_min | log_gdp_adm2_2022 | elev_core_mean_m | log_elev_sd | abs_lat,0.07544652298470332,15.80101132953514,0.4774790765682144,0.16406184064626073,16
+North_America_162,162,160,institutional_regime,is_5a_or_whs | country_analysis | subregion_regime,0.22189121297335526,46.4714002900722,0.4774790765682144,0.3539928723546585,16
+North_America_162,162,160,commercial_infrastructure,has_cableway_core_or_gw5km | log_tourism_core | log_hotels_core | hfp2024_core_mean,0.15203209969086276,31.840578394254074,0.4774790765682144,0.2997290664059943,16
+Europe_National_Park_137,137,135,objective_biodiversity,z_iucn_vertebrates | z_iucn_threatened | z_iucn_endemic | log_core_gbif_specimen_per_km2,0.04405769504163767,5.77408909285908,0.7630241642118861,0.12795250744942033,16
+Europe_National_Park_137,137,135,geography_accessibility,log_area_km2 | log_travel_time_min | log_gdp_adm2_2022 | elev_core_mean_m | log_elev_sd | abs_lat,0.1645453460226329,21.564893189534676,0.7630241642118861,0.3979267341537338,16
+Europe_National_Park_137,137,135,institutional_regime,is_5a_or_whs | country_analysis | subregion_regime,0.4267968790045189,55.93490993110941,0.7630241642118861,0.6733963222376471,16
+Europe_National_Park_137,137,135,commercial_infrastructure,has_cableway_core_or_gw5km | log_tourism_core | log_hotels_core | hfp2024_core_mean,0.1276242441430967,16.726107786496836,0.7630241642118861,0.33964424516033564,16
