@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying study when using the cross-continental protected-area attention dataset, econometric models, or vector figures."
+title: "The Inverted Attention Hierarchy of Protected Areas: replication package"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Chenchen
+    orcid: "https://orcid.org/0009-0005-4884-3861"
+    email: "wangchengzhi22@mails.ucas.ac.cn"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/chengqing198-lang/protected-area-attention-inversion-replication"

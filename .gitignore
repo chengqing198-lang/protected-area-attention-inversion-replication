@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.aux.xml
+.DS_Store
+Thumbs.db
+external_cache/

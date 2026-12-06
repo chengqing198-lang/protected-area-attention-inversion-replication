@@ -1,0 +1,34 @@
+{
+  "title": "The Inverted Attention Hierarchy of Protected Areas: replication package",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-06",
+  "creators": [
+    {
+      "name": "Wang, Chenchen",
+      "orcid": "0009-0005-4884-3861",
+      "affiliation": "Center for Integrative Conservation & Yunnan Key Laboratory for Conservation of Tropical Rainforests and Asian Elephants, Xishuangbanna Tropical Botanical Garden, Chinese Academy of Sciences, Xishuangbanna 666303, China; Yunnan International Joint Laboratory of Southeast Asia Biodiversity Conservation, Menglun 666303, China; University of Chinese Academy of Sciences, Beijing 100049, China"
+    }
+  ],
+  "description": "Reproducible analysis scripts, harmonized 726-site protected-area catalog and raw extracted metrics, econometric and robustness summary tables (Tables 1-6), verified bibliography, and 159.2 mm pure-vector figures (Figs. 1-4) for The Inverted Attention Hierarchy of Protected Areas.",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "protected areas",
+    "conservation culturomics",
+    "Wikipedia pageviews",
+    "IUCN threatened vertebrates",
+    "GBIF",
+    "iNaturalist",
+    "biodiversity monitoring",
+    "public attention"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24891286",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ]
+}
