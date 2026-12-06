@@ -1,0 +1,457 @@
+﻿pa_id,qid,region,subregion_regime,country,n_wiki_langs_total,n_wiki_langs_aggregated,en_wiki_title,zh_wiki_title,local_lang_code,wd_inception_year,wd_wdpa_id,all_lang_views_2019_2025,all_lang_views_2023_2025,all_lang_views_2019_precovid,all_lang_views_2020_2022_covid,en_views_2023_2025,zh_views_2023_2025,local_lang_views_2023_2025,non_en_views_2023_2025,en_views_2019_2025,zh_views_2019_2025
+CN_NNR_001,Q1241468,China,China_Strict_NNR,China,10,5,"Dongtan, Shanghai",上海崇明东滩鸟类国家级自然保护区,zh,,,57356,21345,11096,24915,14865,1633,1633,6480,41482,1633
+CN_NNR_002,Q10878908,China,China_Strict_NNR,China,4,2,Jiuduansha,九段沙,zh,,,16465,7689,2768,6008,2765,4924,4924,4924,7157,9308
+CN_NNR_006,Q30026459,China,China_Strict_NNR,China,1,1,,云南文山国家级自然保护区,zh,,,2,2,0,0,0,2,2,2,0,2
+CN_NNR_007,Q3457375,China,China_5A_WHS_Reserve,China,2,2,,西双版纳国家级自然保护区,zh,1958,96141,2949,2521,38,390,0,2371,2371,2521,0,2566
+CN_NNR_008,Q1493800,China,China_5A_WHS_Reserve,China,13,5,Gaoligong Mountains,高黎贡山,zh,,,59903,29151,7731,23021,9193,17898,17898,19958,20681,34033
+CN_NNR_009,Q27963493,China,China_Strict_NNR,China,2,2,Daweishan ICCA,大围山 (云南省),zh,,,2374,1687,223,464,469,1218,1218,1218,1156,1218
+CN_NNR_011,Q16241859,China,China_Strict_NNR,China,4,3,Jiaozi Snow Mountain,轿子山,zh,,,12220,8816,1356,2048,5084,3634,3634,3732,7160,4962
+CN_NNR_014,Q10935103,China,China_Strict_NNR,China,5,5,Dashanbao Black-necked Crane National Nature Reserve,大山包黑颈鹤国家级自然保护区,zh,,,4096,2743,335,1018,857,1547,1547,1886,1642,1824
+CN_NNR_016,Q83640,China,China_Strict_NNR,China,26,7,Dian Lake,滇池,zh,,95717,167624,83020,24189,60415,25227,43911,43911,57793,55531,83093
+CN_NNR_017,Q15055791,China,China_5A_WHS_Reserve,China,2,2,,白马雪山,zh,,,11976,5770,1541,4665,0,4663,4663,5770,0,8922
+CN_NNR_018,Q30026212,China,China_Strict_NNR,China,1,1,,云南南滚河国家级自然保护区,zh,,,2411,1452,272,687,0,1452,1452,1452,0,2411
+CN_NNR_020,Q17060585,China,China_Strict_NNR,China,1,1,,蝴蝶泉,zh,,,20555,9611,803,10141,0,9611,9611,9611,0,20555
+CN_NNR_021,Q10881383,China,China_Strict_NNR,China,1,1,,云龙天池,zh,2008,,1772,1216,212,344,0,1216,1216,1216,0,1772
+CN_NNR_027,Q10938488,China,China_Strict_NNR,China,1,1,,大青沟,zh,,,2513,1725,265,523,0,1725,1725,1725,0,2513
+CN_NNR_030,Q13770,China,China_Strict_NNR,China,27,8,Helan Mountains,贺兰山,zh,,,150796,75329,18996,56471,25622,41056,41056,49707,52234,80347
+CN_NNR_042,Q537374,China,China_Strict_NNR,China,41,8,Hulun Lake,呼倫湖,zh,,,117538,57826,14437,45275,17722,16040,16040,40104,36075,30548
+CN_NNR_045,Q675467,China,China_Strict_NNR,China,10,4,,达里湖,zh,,,11062,5786,1389,3887,0,2672,2672,5786,0,2762
+CN_NNR_050,Q10902336,China,China_Strict_NNR,China,3,3,Songshan National Nature Reserve,北京松山国家级自然保护区,zh,,,6853,3095,429,3329,1234,1634,1634,1861,1750,4156
+CN_NNR_051,Q30014757,China,China_Strict_NNR,China,1,1,,北京百花山国家级自然保护区,zh,,,1918,1392,0,526,0,1392,1392,1392,0,1918
+CN_NNR_053,Q107635,China,China_5A_WHS_Reserve,China,71,8,Mount Paektu,长白山,zh,,,1901591,803321,265239,833031,32914,259714,259714,770407,72776,603400
+CN_NNR_058,Q10918164,China,China_Strict_NNR,China,2,2,,向海,zh,,,3581,2077,506,998,0,1965,1965,2077,0,3429
+CN_NNR_059,Q17164197,China,China_Strict_NNR,China,1,1,,莫莫格国家级自然保护区,zh,,,857,857,0,0,0,857,857,857,0,857
+CN_NNR_060,Q6674483,China,China_Strict_NNR,China,3,3,Longwanqun National Forest Park,吉林龙湾,zh,,,12126,4765,2407,4954,3211,1485,1485,1554,9617,2440
+CN_NNR_064,Q835789,China,China_5A_WHS_Reserve,China,10,6,Chagan Lake (China),查干湖,zh,,,58105,25370,8021,24714,9008,11871,11871,16362,20050,26569
+CN_NNR_069,Q10885137,China,China_Strict_NNR,China,1,1,,伊通火山群,zh,,,1903,1159,242,502,0,1159,1159,1159,0,1903
+CN_NNR_072,Q11144478,China,China_Strict_NNR,China,1,1,,波罗湖,zh,,,1681,1234,221,226,0,1234,1234,1234,0,1681
+CN_NNR_075,Q30022817,China,China_Strict_NNR,China,1,1,,四川龙溪—虹口国家级自然保护区,zh,,,0,0,0,0,0,0,0,0,0,0
+CN_NNR_076,Q1231660,China,China_Strict_NNR,China,5,2,,米仓山,zh,,,7097,3980,819,2298,0,3756,3756,3980,0,6499
+CN_NNR_077,Q1537157,China,China_Strict_NNR,China,32,8,Mount Gongga,贡嘎山,zh,,,496829,251302,54630,190897,93368,88317,88317,157934,159418,165144
+CN_NNR_078,Q30022961,China,China_Strict_NNR,China,1,1,,四川雪宝顶国家级自然保护区,zh,,,616,501,0,115,0,501,501,501,0,616
+CN_NNR_079,Q48914362,China,China_Strict_NNR,China,1,1,,四川白水河国家级自然保护区,zh,,,1147,782,85,280,0,782,782,782,0,1147
+CN_NNR_080,Q1059996,China,China_5A_WHS_Reserve,China,6,4,Yading,稻城亚丁,zh,,901246,265709,151525,35794,78390,24963,121609,121609,126562,48728,210384
+CN_NNR_083,Q30023143,China,China_5A_WHS_Reserve,China,1,1,,四川老君山国家级自然保护区,zh,,,428,428,0,0,0,428,428,428,0,428
+CN_NNR_085,Q16868553,China,China_Strict_NNR,China,3,1,,黑竹沟,zh,,,9893,4787,1061,4045,0,4787,4787,4787,0,9893
+CN_NNR_089,Q30023380,China,China_Strict_NNR,China,1,1,,,zh,,,0,0,0,0,0,0,0,0,0,0
+CN_NNR_092,Q4111,China,China_5A_WHS_Reserve,China,52,8,Jiuzhaigou,九寨沟,zh,1978,96104,978723,500361,162301,316061,284622,37325,37325,215739,501728,44661
+CN_NNR_093,Q1464658,China,China_5A_WHS_Reserve,China,27,7,Wolong National Nature Reserve,卧龙国家级自然保护区,zh,1979,95695,188634,93484,23859,71291,52273,23094,23094,41211,112218,32803
+CN_NNR_094,Q13799090,China,China_Strict_NNR,China,3,2,,四川唐家河国家级自然保护区,zh,,,672,672,0,0,0,302,302,672,0,302
+CN_NNR_095,Q30023099,China,China_Strict_NNR,China,1,1,,马边大风顶国家级自然保护区,zh,,,442,442,0,0,0,442,442,442,0,442
+CN_NNR_096,Q22329689,China,China_Strict_NNR,China,2,1,,四川蜂桶寨国家级自然保护区,zh,,,58,58,0,0,0,58,58,58,0,58
+CN_NNR_097,Q30022954,China,China_Strict_NNR,China,4,3,Wanglang National Nature Reserve,王朗國家級自然保護區,zh,,,1781,1691,0,90,0,1691,1691,1691,0,1781
+CN_NNR_103,Q30022823,China,China_Strict_NNR,China,1,1,,白水河国家级自然保护区,zh,,,487,378,0,109,0,378,378,378,0,487
+CN_NNR_113,Q10939985,China,China_Strict_NNR,China,1,1,,天津古海岸与湿地国家级自然保护区,zh,,,1960,1192,255,513,0,1192,1192,1192,0,1960
+CN_NNR_115,Q841991,China,China_5A_WHS_Reserve,China,12,5,Liupan Mountains,六盘山,zh,,,70790,35961,6118,28711,618,30434,30434,35343,618,59883
+CN_NNR_124,Q16078737,China,China_Strict_NNR,China,1,1,,牯牛降,zh,,,4121,2763,412,946,0,2763,2763,2763,0,4121
+CN_NNR_127,Q10905066,China,China_Strict_NNR,China,3,2,,升金湖,zh,,,2600,1733,292,575,0,1733,1733,1733,0,2600
+CN_NNR_131,Q11153775,China,China_Strict_NNR,China,3,1,,清凉峰国家级自然保护区,zh,,,2235,1438,265,532,0,1438,1438,1438,0,2235
+CN_NNR_133,Q11053273,China,China_Strict_NNR,China,6,2,Mount Kunyu,崑嵛山,zh,,,16411,8777,2238,5396,3030,5747,5747,5747,6209,10202
+CN_NNR_134,Q11177840,China,China_Strict_NNR,China,2,2,,黄河三角洲,zh,,,17249,8435,2148,6666,0,7379,7379,8435,0,14964
+CN_NNR_135,Q30020306,China,China_Strict_NNR,China,1,1,,山东长岛国家级自然保护区,zh,1982,,1590,1590,0,0,0,1590,1590,1590,0,1590
+CN_NNR_140,Q48927783,China,China_Strict_NNR,China,1,1,,芦芽山风景名胜区,zh,,,3008,1959,333,716,0,1959,1959,1959,0,3008
+CN_NNR_145,Q30021065,China,China_Strict_NNR,China,1,1,,南岭国家级自然保护区,zh,,,2391,1884,0,507,0,1884,1884,1884,0,2391
+CN_NNR_146,Q3457335,China,China_Strict_NNR,China,2,2,,车八岭国家级自然保护区,zh,,,1762,1310,109,343,0,1261,1261,1310,0,1582
+CN_NNR_149,Q15901889,China,China_Strict_NNR,China,1,1,,湛江红树林国家级自然保护区,zh,,,2105,1681,0,424,0,1681,1681,1681,0,2105
+CN_NNR_151,Q10908652,China,China_Strict_NNR,China,6,3,Nanpeng Islands,南澎列岛,zh,,,12157,4402,993,6762,1154,3040,3040,3248,2849,9100
+CN_NNR_152,Q30021410,China,China_Strict_NNR,China,1,1,,,zh,,,203,162,0,41,0,0,0,162,0,0
+CN_NNR_154,Q1165197,China,China_5A_WHS_Reserve,China,19,7,Mount Danxia,丹霞山,zh,,,193548,121649,20405,51494,53686,51401,51401,67963,82188,81133
+CN_NNR_155,Q97346811,China,China_Strict_NNR,China,1,1,,内伶仃岛-福田国家级自然保护区,zh,,,1710,1710,0,0,0,1710,1710,1710,0,1710
+CN_NNR_161,Q11062429,China,China_Strict_NNR,China,3,1,,广西弄岗国家级自然保护区,zh,1994,,2138,1381,267,490,0,1381,1381,1381,0,2138
+CN_NNR_162,Q30022049,China,China_Strict_NNR,China,1,1,,木论国家级自然保护区,zh,,,542,466,0,76,0,466,466,466,0,542
+CN_NNR_165,Q118746525,China,China_Strict_NNR,China,1,1,,猫儿山,zh,,,4629,1037,1454,2138,0,1037,1037,1037,0,4629
+CN_NNR_166,Q6851340,China,China_Strict_NNR,China,6,1,,十万大山,zh,,,37954,21633,3242,13079,0,21633,21633,21633,0,37954
+CN_NNR_169,Q30021842,China,China_Strict_NNR,China,1,1,,九万山国家级自然保护区,zh,,,461,353,0,108,0,353,353,353,0,461
+CN_NNR_177,Q11062379,China,China_Strict_NNR,China,1,1,,广西合浦儒艮国家级自然保护区,zh,,,5078,2587,775,1716,0,2587,2587,2587,0,5078
+CN_NNR_179,Q30028113,China,China_5A_WHS_Reserve,China,2,1,,新疆托木尔峰国家级自然保护区,zh,,,3329,2201,0,1128,0,2201,2201,2201,0,3329
+CN_NNR_181,Q1723644,China,China_5A_WHS_Reserve,China,29,7,Kanas Lake,喀纳斯湖,zh,,,217938,104150,32630,81158,39255,48206,48206,64895,89650,89457
+CN_NNR_182,Q30028152,China,China_5A_WHS_Reserve,China,1,1,,新疆西天山国家级自然保护区,zh,,,2449,2007,0,442,0,2007,2007,2007,0,2449
+CN_NNR_183,Q109180668,China,China_Strict_NNR,China,1,1,,新疆甘家湖梭梭林国家级自然保护区,zh,1983,,1482,922,0,560,0,922,922,922,0,1482
+CN_NNR_184,Q27900440,China,China_Strict_NNR,China,6,2,Lop Nur Wild Camel National Nature Reserve,新疆罗布泊野骆驼国家级自然保护区,zh,1986,,24724,12804,2689,9231,8962,3842,3842,3842,20305,4419
+CN_NNR_185,Q11059361,China,China_Strict_NNR,China,5,4,Bayanbulak Grassland National Nature Reserve,巴音布鲁克草原,zh,,,54372,44924,2986,6462,11213,32704,32704,33711,20661,32704
+CN_NNR_190,Q11134911,China,China_Strict_NNR,China,6,3,Dafeng Milu Nature Reserve,江苏大丰麋鹿国家级自然保护区,zh,1986,,11630,6070,1803,3757,2132,3530,3530,3938,4586,6538
+CN_NNR_191,Q29638529,China,China_Strict_NNR,China,2,1,,盐城湿地珍禽国家级自然保护区,zh,,,524,524,0,0,0,524,524,524,0,524
+CN_NNR_194,Q11135276,China,China_5A_WHS_Reserve,China,1,1,,江西武夷山国家级自然保护区,zh,2002,,3014,1715,363,936,0,1715,1715,1715,0,3014
+CN_NNR_195,Q14579421,China,China_5A_WHS_Reserve,China,1,1,,井冈山自然保护区,zh,,,570,441,9,120,0,441,441,441,0,570
+CN_NNR_197,Q6203420,China,China_Strict_NNR,China,8,3,Jiuling Mountains,九嶺山,zh,,,8171,4342,1354,2475,2217,1989,1989,2125,5134,2742
+CN_NNR_202,Q622616,China,China_5A_WHS_Reserve,China,46,8,Mount Lu,庐山,zh,,,461781,217964,70090,173727,56173,103846,103846,161791,117068,203331
+CN_NNR_206,Q30019941,China,China_Strict_NNR,China,1,1,,桃红岭梅花鹿国家级自然保护区,zh,,,785,745,0,40,0,745,745,745,0,785
+CN_NNR_209,Q31684771,China,China_Strict_NNR,China,5,2,Mount Wuling,雾灵山,zh,,,13259,6663,1815,4781,2425,4238,4238,4238,5445,7814
+CN_NNR_210,Q10907524,China,China_Strict_NNR,China,3,2,"Nanshan District, Zhuolu County",赵家蓬区,zh,,,1923,813,424,686,768,45,45,45,1685,238
+CN_NNR_211,Q97347290,China,China_Strict_NNR,China,1,1,,大海陀国家级自然保护区,zh,,,1248,870,0,378,0,870,870,870,0,1248
+CN_NNR_216,Q11141299,China,China_Strict_NNR,China,3,3,Saihanba National Forest Park,河北塞罕坝国家级自然保护区,zh,1993,,31945,12855,4020,15070,10718,1574,1574,2137,28952,1574
+CN_NNR_217,Q48935670,China,China_Strict_NNR,China,2,2,Liujiang Basin Geological Relics National Nature Reserve,柳江盆地地质遗迹国家级自然保护区,zh,,,1709,1134,167,408,0,1134,1134,1134,0,1709
+CN_NNR_220,Q17026879,China,China_Strict_NNR,China,1,1,,都山设治局,zh,,,911,658,90,163,0,658,658,658,0,911
+CN_NNR_222,Q30020564,China,China_Strict_NNR,China,1,1,,连康山国家级自然保护区,zh,,,397,334,0,63,0,334,334,334,0,397
+CN_NNR_223,Q10885309,China,China_Strict_NNR,China,5,2,Funiu Mountains,伏牛山,zh,,,33538,16680,4021,12837,3263,13417,13417,13417,6396,27142
+CN_NNR_224,Q3457330,China,China_Strict_NNR,China,4,3,Baotianman National Nature Reserve,河南宝天曼国家级自然保护区,zh,,,4335,2537,700,1098,862,1593,1593,1675,1759,2399
+CN_NNR_225,Q15929049,China,China_Strict_NNR,China,1,1,,郑州黄河湿地自然保护区,zh,,,1333,786,189,358,0,786,786,786,0,1333
+CN_NNR_227,Q11141448,China,China_Strict_NNR,China,1,1,,河南丹江湿地国家级自然保护区,zh,,,1197,796,174,227,0,796,796,796,0,1197
+CN_NNR_229,Q11141701,China,China_Strict_NNR,China,1,1,,河南董寨鸟类国家级自然保护区,zh,,,2392,1668,317,407,0,1668,1668,1668,0,2392
+CN_NNR_230,Q11141483,China,China_Strict_NNR,China,1,1,,河南南阳恐龙蛋化石群国家级自然保护区,zh,,,3522,1799,508,1215,0,1799,1799,1799,0,3522
+CN_NNR_234,Q909648,China,China_Strict_NNR,China,13,5,Tianmu Mountain,天目山,zh,,96162,61105,29569,10001,21535,12803,9569,9569,16766,30138,12808
+CN_NNR_235,Q8039405,China,China_Strict_NNR,China,2,2,Wuyanling National Nature Reserve,浙江乌岩岭国家级自然保护区,zh,,,5455,3084,828,1543,1352,1732,1732,1732,2730,2725
+CN_NNR_237,Q5621801,China,China_Strict_NNR,China,5,2,Gutianshan National Nature Reserve,古田山国家级自然保护区,zh,,,4559,2428,834,1297,929,1499,1499,1499,2316,2243
+CN_NNR_238,Q5443450,China,China_Strict_NNR,China,3,2,Fengyangshan–Baishanzu National Nature Reserve,,zh,,,2473,1444,402,627,1208,0,0,236,2237,0
+CN_NNR_239,Q10879647,China,China_Strict_NNR,China,2,1,,九龙山 (丽水),zh,,,1172,837,71,264,0,837,837,837,0,1172
+CN_NNR_240,Q28794486,China,China_Strict_NNR,China,3,1,,韭山列岛,zh,,,4320,2860,398,1062,0,2860,2860,2860,0,4320
+CN_NNR_243,Q29621972,China,China_Strict_NNR,China,2,1,,海南尖峰岭国家级自然保护区,zh,,,1621,1462,0,159,0,1462,1462,1462,0,1621
+CN_NNR_244,Q693429,China,China_Strict_NNR,China,17,4,Wuzhi Mountain,五指山 (海南),zh,,,83002,47770,7641,27591,23068,20719,20719,24702,41808,35369
+CN_NNR_246,Q5296078,China,China_Strict_NNR,China,6,4,Dongzhai Port Nature Reserve,海南东寨港国家级自然保护区,zh,1980,,6987,4494,871,1622,2463,1797,1797,2031,4922,1797
+CN_NNR_249,Q5243683,China,China_Strict_NNR,China,6,4,Dazhou Island,大洲岛,zh,,,10523,4876,1711,3936,2395,2316,2316,2481,5753,4206
+CN_NNR_250,Q30022384,China,China_Strict_NNR,China,2,2,Hainan Bawangling National Nature Reserve,霸王岭国家级自然保护区,zh,,,7622,4014,930,2678,2375,1639,1639,1639,5364,2258
+CN_NNR_253,Q24833796,China,China_Strict_NNR,China,1,1,,星斗山国家级自然保护区,zh,,,305,202,37,66,0,202,202,202,0,305
+CN_NNR_254,Q30020651,China,China_Strict_NNR,China,1,1,,五峰后河国家级自然保护区,zh,1985,,418,389,0,29,0,389,389,389,0,418
+CN_NNR_255,Q1359055,China,China_5A_WHS_Reserve,China,33,8,Shennongjia,神农架林区,zh,,,319913,154575,36659,128679,39296,98296,98296,115279,85224,192355
+CN_NNR_257,Q10930662,China,China_Strict_NNR,China,1,1,,堵河源自然保护区,zh,,,248,192,0,56,0,192,192,192,0,248
+CN_NNR_259,Q10878777,China,China_Strict_NNR,China,9,4,Jiugong Mountains,九宫山,zh,,,17001,8609,2356,6036,1205,7199,7199,7404,2372,14127
+CN_NNR_261,Q6673852,China,China_Strict_NNR,China,7,4,Longgan Lake,龙感湖,zh,,,8331,3639,1629,3063,1757,1720,1720,1882,4764,3182
+CN_NNR_267,Q30020689,China,China_Strict_NNR,China,1,1,,石首麋鹿国家级自然保护区,zh,,,841,765,0,76,0,765,765,765,0,841
+CN_NNR_273,Q30020866,China,China_Strict_NNR,China,1,1,,八大公山国家级自然保护区,zh,,,1812,1206,211,395,0,1206,1206,1206,0,1812
+CN_NNR_275,Q10931621,China,China_Strict_NNR,China,3,2,Huping Mountain,壶瓶山,zh,,,3845,2161,685,999,335,1826,1826,1826,335,3510
+CN_NNR_276,Q15891810,China,China_Strict_NNR,China,1,1,,莽山,zh,,,12083,9261,985,1837,0,9261,9261,9261,0,12083
+CN_NNR_277,Q15898337,China,China_Strict_NNR,China,7,3,Dupang Mountains,都庞岭,zh,,,8282,4144,1307,2831,1195,2849,2849,2949,2576,5512
+CN_NNR_281,Q644965,China,China_5A_WHS_Reserve,China,25,7,Mount Heng (Hunan),衡山,zh,,,228339,113792,33293,81254,29018,63498,63498,84774,57050,121938
+CN_NNR_284,Q30020995,China,China_Strict_NNR,China,1,1,,高望界国家级自然保护区,zh,,,303,233,0,70,0,233,233,233,0,303
+CN_NNR_290,Q15920669,China,China_Strict_NNR,China,2,1,,湖南东洞庭湖国家级自然保护区,zh,,,2203,1549,231,423,0,1549,1549,1549,0,2203
+CN_NNR_296,Q48908949,China,China_Strict_NNR,China,1,1,,湖南金童山国家级自然保护区,zh,,,1135,874,178,83,0,874,874,874,0,1135
+CN_NNR_299,Q10894374,China,China_Strict_NNR,China,1,1,,兴隆山,zh,,,4134,2175,655,1304,0,2175,2175,2175,0,4134
+CN_NNR_301,Q1072879,China,China_Strict_NNR,China,34,8,Qilian Mountains,祁连山,zh,,,290014,133233,38804,117977,49308,52535,52535,83925,107950,109472
+CN_NNR_303,Q14101019,China,China_Strict_NNR,China,1,1,,太子山林场,zh,,,841,763,0,78,0,763,763,763,0,841
+CN_NNR_309,Q19853188,China,China_Strict_NNR,China,1,1,,甘肃安西极旱荒漠国家级自然保护区,zh,,,1142,737,200,205,0,737,737,737,0,1142
+CN_NNR_321,Q1305377,China,China_5A_WHS_Reserve,China,5,3,Wuyishan,武夷山,zh,,,41266,17914,5673,17679,692,15167,15167,17222,1808,36021
+CN_NNR_324,Q30019462,China,China_Strict_NNR,China,1,1,,龙栖山国家级自然保护区,zh,,,464,376,0,88,0,376,376,376,0,464
+CN_NNR_330,Q10911446,China,China_Strict_NNR,China,1,1,,厦门珍稀海洋物种国家级自然保护区,zh,,,1766,1179,204,383,0,1179,1179,1179,0,1766
+CN_NNR_335,Q3457459,China,China_5A_WHS_Reserve,China,6,4,Qomolangma National Nature Preserve,珠穆朗玛峰国家级自然保护区,zh,1989,301953,40340,17944,6848,15548,11334,3296,3296,6610,26288,6890
+CN_NNR_337,Q19742,China,China_5A_WHS_Reserve,China,18,7,Yarlung Tsangpo Grand Canyon,雅鲁藏布大峡谷,zh,,,531656,277975,61463,192218,200259,26140,26140,77716,388439,52046
+CN_NNR_339,Q14534331,China,China_Strict_NNR,China,4,3,Lalu Wetlands National Nature Preserve,拉鲁湿地国家级自然保护区,zh,,,4786,2264,759,1763,965,1299,1299,1299,2048,2738
+CN_NNR_347,Q10565871,China,China_Strict_NNR,China,1,1,,雷公山,zh,,,3937,2260,582,1095,0,2260,2260,2260,0,3937
+CN_NNR_348,Q18110028,China,China_5A_WHS_Reserve,China,1,1,,贵州茂兰国家级自然保护区,zh,,,2510,1399,306,805,0,1399,1399,1399,0,2510
+CN_NNR_349,Q11116077,China,China_5A_WHS_Reserve,China,36,5,Fanjingshan,梵净山,zh,,,619420,213778,125087,280555,104712,79097,79097,109066,338705,173285
+CN_NNR_351,Q1930897,China,China_Strict_NNR,China,10,4,Caohai Lake,草海,zh,,,15188,7133,3110,4945,2618,3791,3791,4515,6139,6615
+CN_NNR_352,Q18110026,China,China_Strict_NNR,China,1,1,,貴州麻陽河國家級自然保護區,zh,,,1149,722,153,274,0,722,722,722,0,1149
+CN_NNR_353,Q18109771,China,China_Strict_NNR,China,1,1,,贵州赤水桫椤国家级自然保护区,zh,,,1724,1072,275,377,0,1072,1072,1072,0,1724
+CN_NNR_358,Q872696,China,China_Strict_NNR,China,4,3,Yiwulü Mountain,医巫闾山,zh,,,28790,14093,3829,10868,3232,9255,9255,10861,7475,18087
+CN_NNR_363,Q30015757,China,China_Strict_NNR,China,1,1,,辽河口国家级自然保护区,zh,,,650,557,0,93,0,557,557,557,0,650
+CN_NNR_364,Q30015694,China,China_Strict_NNR,China,1,1,,鸭绿江口湿地国家级自然保护区,zh,,,317,317,0,0,0,317,317,317,0,317
+CN_NNR_366,Q30015586,China,China_Strict_NNR,China,1,1,,蛇岛老铁山国家级自然保护区,zh,,,456,456,0,0,0,456,456,456,0,456
+CN_NNR_369,Q51606427,China,China_5A_WHS_Reserve,China,2,2,,金石滩,zh,,,11756,8452,1038,2266,0,7865,7865,8452,0,11168
+CN_NNR_374,Q3321891,China,China_Strict_NNR,China,3,3,,缙云山,zh,,,8992,4559,1187,3246,0,3635,3635,4559,0,6894
+CN_NNR_375,Q30022733,China,China_Strict_NNR,China,1,1,,重慶五里坡國家級自然保護區,zh,,,2185,1802,0,383,0,1802,1802,1802,0,2185
+CN_NNR_376,Q109712806,China,China_Strict_NNR,China,1,1,,阴条岭,zh,,,2223,1987,0,236,0,1987,1987,1987,0,2223
+CN_NNR_377,Q1156502,China,China_Strict_NNR,China,17,7,Daba Mountains,大巴山,zh,,,84328,39574,11593,33161,15018,15081,15081,24556,35663,30474
+CN_NNR_378,Q3321893,China,China_5A_WHS_Reserve,China,12,4,Mount Jinfo,金佛山,zh,,,36232,21495,4963,9774,10452,9465,9465,11043,17734,15303
+CN_NNR_379,Q30022695,China,China_Strict_NNR,China,1,1,,重庆市雪宝山国家森林公园,zh,,,0,0,0,0,0,0,0,0,0,0
+CN_NNR_382,Q30023664,China,China_Strict_NNR,China,1,1,,四川马鞍山自然保护区,zh,,,31,31,0,0,0,31,31,31,0,31
+CN_NNR_383,Q6924020,China,China_5A_WHS_Reserve,China,12,6,Mount Taibai,太白山,zh,,,101725,49437,11941,40347,16270,25141,25141,33167,34954,50642
+CN_NNR_389,Q5072099,China,China_Strict_NNR,China,3,2,Changqing National Nature Reserve,长青国家级自然保护区,zh,,,7711,4044,991,2676,2733,1311,1311,1311,6077,1634
+CN_NNR_391,Q5466623,China,China_Strict_NNR,China,2,2,Foping National Nature Reserve,佛坪国家级自然保护区,zh,,,11241,5451,1484,4306,3745,1706,1706,1706,9039,2202
+CN_NNR_407,Q1790760,China,China_5A_WHS_Reserve,China,32,7,Hoh Xil,可可西里,zh,,555624859,303597,111074,37710,154813,29947,69729,69729,81127,70110,201160
+CN_NNR_409,Q201294,China,China_5A_WHS_Reserve,China,68,8,Qinghai Lake,青海湖,zh,,,740220,332110,100880,307230,142589,94222,94222,189521,308878,206049
+CN_NNR_411,Q24834333,China,China_Strict_NNR,China,2,1,,凉水国家级自然保护区,zh,,,407,251,37,119,0,251,251,251,0,407
+CN_NNR_412,Q109347296,China,China_Strict_NNR,China,1,1,,丰林国家级自然保护区,zh,,,525,316,0,209,0,316,316,316,0,525
+CN_NNR_414,Q525925,China,China_Strict_NNR,China,12,6,Huzhong District,呼中区,zh,,,18072,6735,4610,6727,2533,2898,2898,4202,8538,6126
+CN_NNR_416,Q30542242,China,China_Strict_NNR,China,3,1,,绰纳河,zh,,,1267,905,190,172,0,905,905,905,0,1267
+CN_NNR_419,Q30017545,China,China_Strict_NNR,China,1,1,,,zh,,,180,149,0,31,0,0,0,149,0,0
+CN_NNR_420,Q11179778,China,China_Strict_NNR,China,1,1,,黑龙江挠力河国家级自然保护区,zh,,,980,683,112,185,0,683,683,683,0,980
+CN_NNR_424,Q30017439,China,China_Strict_NNR,China,1,1,,,zh,,,62,62,0,0,0,0,0,62,0,0
+CN_NNR_431,Q30017623,China,China_Strict_NNR,China,1,1,,胜山国家级自然保护区,zh,,,362,276,0,86,0,276,276,276,0,362
+NA_001,Q129902,North_America,US_National_Park,United States,34,8,Capitol Reef National Park,卡皮特尔沙岩国家公园,en,1937,2511,627840,248758,102954,276128,205913,4216,205913,42845,537124,5806
+NA_002,Q152660,North_America,US_National_Park,United States,43,7,Sequoia National Park,巨杉國家公園,en,1890,,2594947,941125,464092,1189730,625624,34458,625624,315501,1887489,47800
+NA_003,Q152820,North_America,US_National_Park,United States,32,8,Cuyahoga Valley National Park,凯霍加谷国家公园,en,2000,367631,581495,213322,100854,267319,193346,3514,193346,19976,522776,5563
+NA_004,Q163515,North_America,US_National_Park,United States,31,8,Isle Royale National Park,皇家島國家公園,en,1940,977,684143,312276,72749,299118,289200,2511,289200,23076,627244,5382
+NA_005,Q175688,North_America,US_National_Park,United States,30,8,Congaree National Park,康加里国家公园,en,2003,367335,474548,181586,71212,221750,162609,3077,162609,18977,428052,6130
+NA_006,Q180402,North_America,US_National_Park,United States,75,8,Yosemite National Park,優勝美地國家公園,en,1890,975,6794197,2763962,1117241,2912994,1548841,121135,1548841,1215121,3967449,277527
+NA_007,Q191824,North_America,US_National_Park,United States,34,6,Redwood National Park,,en,1968,,582370,227115,96216,259039,52634,0,52634,174481,111928,0
+NA_008,Q205325,North_America,US_National_Park,United States,51,8,Zion National Park,錫安國家公園,en,1919,991,2559382,913936,515303,1130143,652095,32149,652095,261841,1931063,76696
+NA_009,Q205952,North_America,US_National_Park,United States,46,8,Hawaiʻi Volcanoes National Park,夏威夷火山國家公園,en,1916,999916,669500,237105,118233,314162,137773,12102,137773,99332,359839,33927
+NA_010,Q219562,North_America,US_National_Park,United States,54,8,Bryce Canyon National Park,布萊斯峽谷國家公園,en,1928,1000,2109009,816799,397351,894859,539525,48922,539525,277274,1460523,87659
+NA_011,Q220289,North_America,US_National_Park,United States,50,8,Grand Canyon National Park,大峽谷國家公園,en,1919,972,2242889,857542,481809,903538,523178,97645,523178,334364,1187343,238091
+NA_012,Q222695,North_America,US_National_Park,United States,46,8,Grand Teton National Park,大提頓國家公園,en,1929,983,2131858,831786,263436,1036636,636141,2435,636141,195645,1687063,5251
+NA_013,Q223969,North_America,US_National_Park,United States,44,8,Arches National Park,拱門國家公園,en,1971,996,1879218,672007,300858,906353,503472,21032,503472,168535,1472910,50353
+NA_014,Q237128,North_America,US_National_Park,United States,54,8,Mesa Verde National Park,弗德台地国家公园,en,1906,997,1632477,577772,296034,758671,419168,6778,419168,158604,1235181,10372
+NA_015,Q239304,North_America,US_National_Park,United States,34,8,Crater Lake National Park,火山口湖國家公園,en,1902,990,749576,292075,139297,318204,228737,9280,228737,63338,592214,19312
+NA_016,Q242111,North_America,US_National_Park,United States,47,8,Death Valley National Park,死亡谷國家公園,en,1994,367731,2524014,951563,430374,1142077,453231,31864,453231,498332,1156191,91245
+NA_017,Q242681,North_America,US_National_Park,United States,52,8,Mammoth Cave National Park,猛犸洞国家公园,en,1941,371415,2246902,974680,224695,1047527,820490,20584,820490,154190,1883498,44814
+NA_018,Q273195,North_America,US_National_Park,United States,47,8,Carlsbad Caverns National Park,卡尔斯巴德洞窟国家公园,en,1930,999,1393031,519840,212372,660819,438457,7113,438457,81383,1201323,14759
+NA_019,Q274131,North_America,US_National_Park,United States,60,8,Everglades National Park,大沼澤地國家公園,en,1947,971,1661665,698389,288224,675052,334515,34158,334515,363874,818264,54123
+NA_020,Q305880,North_America,US_National_Park,United States,33,8,Black Canyon of the Gunnison National Park,甘尼森布莱克峡谷国家公园,en,1933,366044,518680,188175,73476,257029,163609,2522,163609,24566,456800,3626
+NA_021,Q305949,North_America,US_National_Park,United States,41,8,Petrified Forest National Park,石化林國家公園,en,1962,555672194,1241356,418873,221635,600848,326564,6494,326564,92309,988441,14423
+NA_022,Q306193,North_America,US_National_Park,United States,36,8,Channel Islands National Park,海峡群岛国家公园,en,1980,1033,413766,176936,64934,171896,133326,5156,133326,43610,318672,10788
+NA_023,Q306216,North_America,US_National_Park,United States,36,8,Badlands National Park,恶地国家公园,en,1939,4444406,1690721,596459,263375,830887,460644,1252,460644,135815,1343162,7504
+NA_024,Q337396,North_America,US_National_Park,United States,42,8,Acadia National Park,阿卡迪亚国家公园,en,1916,2353,1460355,591649,309843,558863,500252,8948,500252,91397,1221787,20414
+NA_025,Q370501,North_America,US_National_Park,United States,29,8,Guadalupe Mountains National Park,瓜達盧普山國家公園,en,1972,2984,392197,139262,70977,181958,118303,1367,118303,20959,336773,1367
+NA_026,Q372093,North_America,US_National_Park,United States,51,8,Olympic National Park,奧林匹克國家公園,en,1938,2579,1481514,628161,206514,646839,500391,16372,500391,127770,1191259,34053
+NA_027,Q373567,North_America,US_National_Park,United States,54,8,Glacier National Park (U.S.),冰河國家公園 (美國),en,1910,11111516,1730165,706990,275225,747950,517636,35667,517636,189354,1283001,44984
+NA_028,Q464004,North_America,US_National_Park,United States,46,8,Great Smoky Mountains National Park,大煙山國家公園,en,1934,369223,1488296,615323,226745,646228,466886,15947,466886,148437,1126186,28838
+NA_029,Q491005,North_America,US_National_Park,United States,33,8,Virgin Islands National Park,維爾京群島國家公園,en,1956,342,185235,77699,27531,80005,64479,1289,64479,13220,151931,2209
+NA_030,Q541856,North_America,US_National_Park,United States,39,8,Canyonlands National Park,峽谷地國家公園,en,1964,982,689054,269095,128729,291230,191997,8853,191997,77098,506101,16500
+NA_031,Q609902,North_America,US_National_Park,United States,33,8,Katmai National Park and Preserve,卡特邁國家公園和自然保護區,en,1980,1009,536611,234959,63361,238291,171121,4912,171121,63838,387927,9225
+NA_032,Q676206,North_America,US_National_Park,United States,33,8,Saguaro National Park,巨人柱國家公園,en,1994,374162,623255,239827,100871,282557,180556,7267,180556,59271,470784,15202
+NA_033,Q735202,North_America,US_National_Park,United States,37,8,Joshua Tree National Park,約書亞樹國家公園,en,1994,370321,2464855,1074179,423358,967318,775969,42895,775969,298210,1777375,79087
+NA_034,Q748597,North_America,US_National_Park,United States,40,8,Wrangell–St. Elias National Park and Preserve,蘭格爾-聖埃利亞斯國家公園暨保護區,en,1980,22490,354139,164464,43749,145926,131084,3090,131084,33380,278612,3716
+NA_035,Q777183,North_America,US_National_Park,United States,36,8,Rocky Mountain National Park,洛磯山國家公園,en,1915,984,999521,363419,208605,427497,275911,6956,275911,87508,783011,14661
+NA_036,Q836264,North_America,US_National_Park,United States,31,8,Kobuk Valley National Park,科伯克谷國家公園,en,1980,1015,133565,56941,22495,54129,48254,1193,48254,8687,109551,2075
+NA_037,Q841503,North_America,US_National_Park,United States,32,8,Kenai Fjords National Park,基奈峽灣國家公園,en,1980,1016,272544,104519,35857,132168,83722,2436,83722,20797,215070,4783
+NA_038,Q843075,North_America,US_National_Park,United States,35,8,National Park of American Samoa,美屬薩摩亞國家公園,en,1988,555556172,257603,106252,32670,118681,92751,1380,92751,13501,221167,2595
+NA_039,Q866080,North_America,US_National_Park,United States,35,8,Biscayne National Park,比斯坎國家公園,en,1980,1024,353348,151469,55464,146415,119416,6091,119416,32053,278120,9001
+NA_040,Q936623,North_America,US_National_Park,United States,35,8,Kings Canyon National Park,金斯峡谷国家公园,en,1940,11115335,679861,251776,124123,303962,220203,3525,220203,31573,598613,4786
+NA_041,Q944329,North_America,US_National_Park,United States,36,8,Mount Rainier National Park,雷尼尔山国家公园,en,1899,372151,630652,263312,111285,256055,187597,12189,187597,75715,435101,18428
+NA_042,Q1074719,North_America,US_National_Park,United States,14,5,Chiricahua National Park,奇里卡瓦国家公园,en,1924,1039,1476,675,186,615,0,0,0,675,0,0
+NA_043,Q1137401,North_America,US_National_Park,United States,33,8,Shenandoah National Park,仙納度國家公園,en,1935,989,883680,328938,184742,370000,261425,9397,261425,67513,715451,20617
+NA_044,Q1137640,North_America,US_National_Park,United States,32,7,Haleakalā National Park,哈莱阿卡拉国家公园,en,1961,999915,320205,148990,50632,120583,124915,3270,124915,24075,254912,4253
+NA_045,Q1137657,North_America,US_National_Park,United States,32,8,Great Basin National Park,大盆地國家公園,en,1987,12165,563373,192324,96469,274580,170079,2993,170079,22245,505024,6142
+NA_046,Q1137669,North_America,US_National_Park,United States,33,8,Theodore Roosevelt National Park,西奥多·羅斯福國家公園,en,1978,4444407,540644,228061,74693,237890,189634,2678,189634,38427,453327,5675
+NA_047,Q1143416,North_America,US_National_Park,United States,31,8,Hot Springs National Park,温泉国家公园,en,1921,,492536,177448,83900,231188,153888,2843,153888,23560,433672,6758
+NA_048,Q1143655,North_America,US_National_Park,United States,31,8,Dry Tortugas National Park,干龟岛国家公园,en,1992,61706,953270,457509,91886,403875,402802,3327,402802,54707,831083,4310
+NA_049,Q1163542,North_America,US_National_Park,United States,31,8,Lassen Volcanic National Park,拉森火山國家公園,en,1916,11115337,679998,246618,97651,335729,211916,6017,211916,34702,592715,12329
+NA_050,Q1163799,North_America,US_National_Park,United States,32,8,North Cascades National Park,北喀斯喀特国家公园,en,1968,979,555657,211836,84777,259044,181705,4279,181705,30131,475033,8755
+NA_051,Q1200164,North_America,US_National_Park,United States,28,8,White Sands National Park,白沙国家公园,en,1933,1023,1037096,488352,21334,527410,375613,12219,375613,112739,822339,22766
+NA_052,Q1334313,North_America,US_National_Park,United States,31,8,Wind Cave National Park,風穴國家公園,en,1903,4444408,390369,148965,64040,177364,128542,2280,128542,20423,343339,4211
+NA_053,Q1368788,North_America,US_National_Park,United States,30,7,Voyageurs National Park,樵夫國家公園,en,1975,988,350395,136334,52321,161740,121444,1977,121444,14890,318764,3842
+NA_054,Q1783768,North_America,US_National_Park,United States,24,6,Pinnacles National Park,尖頂國家公園,en,2013,1035,643270,219709,113754,309807,193467,5060,193467,26242,577173,11037
+NA_055,Q6023179,North_America,US_National_Park,United States,16,6,Indiana Dunes National Park,印第安納沙丘國家公園,en,2019,1077,549515,208180,121322,220013,191217,3788,191217,16963,517768,5906
+NA_056,Q49482738,North_America,US_National_Park,United States,2,1,Denali National Park,,en,,,79250,36086,11963,31201,36086,0,36086,0,79250,0
+NA_057,Q49495619,North_America,US_National_Park,United States,2,1,Great Sand Dunes National Park,,en,,,21029,6120,6208,8701,6120,0,6120,0,21029,0
+NA_058,Q131274238,North_America,US_National_Park,United States,1,1,New River Gorge National Park,,en,,,743,410,0,333,410,0,410,0,743,0
+NA_059,Q139118523,North_America,US_National_Park,United States,1,1,Glacier Bay National Park,,en,,,10811,4114,1625,5072,4114,0,4114,0,10811,0
+NA_060,Q139487714,North_America,US_National_Park,United States,1,1,Gates of the Arctic National Park,,en,,,5503,2580,823,2100,2580,0,2580,0,5503,0
+NA_061,Q139487734,North_America,US_National_Park,United States,1,1,Katmai National Park,,en,,,37864,29424,1756,6684,29424,0,29424,0,37864,0
+NA_062,Q139487743,North_America,US_National_Park,United States,1,1,Lake Clark National Park,,en,,,33838,16225,4299,13314,16225,0,16225,0,33838,0
+NA_063,Q351,North_America,US_National_Park,United States,99,8,Yellowstone National Park,黃石國家公園,en,1872,377207,16496475,6262081,2363674,7870720,3067427,245193,3067427,3194654,8852999,570114
+NA_064,Q139437521,North_America,US_National_Park,,1,1,Wrangell–St. Elias National Park,,en,,,1849,796,204,849,796,0,796,0,1849,0
+NA_065,Q253517,North_America,Canada_National_Park,Canada,19,7,Cape Breton Highlands National Park,布雷顿角高地国家公园,en,1936,624,133883,54397,24911,54575,41827,2151,41827,12570,102170,4215
+NA_066,Q257598,North_America,Canada_National_Park,Canada,41,8,Gros Morne National Park,格罗斯莫恩国家公园,en,2005,619,373345,156718,64572,152055,125792,2465,125792,30926,296236,5340
+NA_067,Q283482,North_America,Canada_National_Park,Canada,17,7,Pukaskwa National Park,普卡斯克瓦国家公园,en,1971,620,76639,29784,12092,34763,25122,820,25122,4662,65084,1770
+NA_068,Q152688,North_America,Canada_National_Park,Canada,17,7,Torngat Mountains National Park,托恩盖特山国家公园,en,2005,555516421,86410,39300,12609,34501,33036,208,33036,6264,71201,208
+NA_069,Q200590,North_America,Canada_National_Park,Canada,27,7,Ivvavik National Park,伊瓦维克国家公园,en,1984,100672,69537,28447,11804,29286,23310,746,23310,5137,56759,1397
+NA_070,Q41858,North_America,Canada_National_Park,Canada,61,8,Banff National Park,班夫国家公园,en,1885,615,2414634,969553,472278,972803,671292,64337,671292,298261,1723857,148847
+NA_071,Q503429,North_America,Canada_National_Park,Canada,45,8,Jasper National Park,賈斯珀國家公園,en,1907,614,651828,274804,115985,261039,191390,11837,191390,83414,455166,27488
+NA_072,Q583518,North_America,Canada_National_Park,Canada,18,7,Georgian Bay Islands National Park,喬治亞灣群島國家公園,en,1930,66090,48201,18875,9316,20010,14911,812,14911,3964,38812,1328
+NA_073,Q597959,North_America,Canada_National_Park,Canada,16,7,Tuktut Nogait National Park,图克图特诺加特国家公园,en,1998,101590,93365,41348,14903,37114,38394,708,38394,2954,86434,1149
+NA_074,Q789743,North_America,Canada_National_Park,Canada,23,7,Auyuittuq National Park,奥尤特克国家公园,en,1976,613,148327,59977,25921,62429,48456,1239,48456,11521,120398,2583
+NA_075,Q795176,North_America,Canada_National_Park,Canada,17,7,Kejimkujik National Park,克吉姆库吉克国家公园,en,1974,629,92412,33872,21019,37521,25873,740,25873,7999,70176,1481
+NA_076,Q795332,North_America,Canada_National_Park,Canada,18,7,Sirmilik National Park,谢米里克国家公园,en,2001,300103,42306,18164,7410,16732,12880,1040,12880,5284,30279,2033
+NA_077,Q828404,North_America,Canada_National_Park,Canada,34,7,Yoho National Park,约霍国家公园,en,1886,623,331969,127855,64388,139726,98185,1443,98185,29670,258415,1443
+NA_078,Q636823,North_America,Canada_National_Park,Canada,18,7,Thousand Islands National Park,千岛群岛国家公园,en,1904,638,83204,35787,14485,32932,22498,1962,22498,13289,54697,4020
+NA_079,Q738582,North_America,Canada_National_Park,Canada,42,8,Kluane National Park and Reserve,克盧恩國家公園及保留地,en,1972,612,162955,65565,25661,71729,46251,749,46251,19314,114896,749
+NA_080,Q771612,North_America,Canada_National_Park,Canada,24,8,Aulavik National Park,奥拉维克国家公园,en,2001,100676,55954,21267,9925,24762,16205,810,16205,5062,43116,1538
+NA_081,Q775595,North_America,Canada_National_Park,Canada,18,7,Gulf Islands National Park Reserve,海灣群島國家公園保護區,en,2010,305157,50468,18975,10641,20852,15519,641,15519,3456,41560,941
+NA_082,Q391338,North_America,Canada_National_Park,Canada,48,8,Wood Buffalo National Park,森林野牛国家公园,en,1922,611,421079,148368,69468,203243,99627,2390,99627,48741,281019,5450
+NA_083,Q391391,North_America,Canada_National_Park,Canada,44,8,Nahanni National Park Reserve,納漢尼國家公園保留地,en,1976,616,795281,463137,47100,285044,402159,2320,402159,60978,675992,4408
+NA_084,Q902778,North_America,Canada_National_Park,Canada,33,7,Waterton Lakes National Park,沃特顿湖国家公园,en,1895,626,247005,91255,51376,104374,69038,5538,69038,22217,196059,10356
+NA_085,Q991459,North_America,Canada_National_Park,Canada,22,8,Bruce Peninsula National Park,布鲁斯半岛国家公园,en,1987,12801,135252,46391,33587,55274,36433,1669,36433,9958,103093,3874
+NA_086,Q861957,North_America,Canada_National_Park,Canada,14,6,Nááts'ihch'oh National Park Reserve,纳茨伊奇沃国家公园保留地,en,2014,555566942,30716,14951,3958,11807,12274,569,12274,2677,24877,894
+NA_087,Q862157,North_America,Canada_National_Park,Canada,15,6,Mingan Archipelago National Park Reserve,明根群岛国家公园保留地,en,1984,308462,74445,31866,12298,30281,18697,281,18697,13169,34632,281
+NA_088,Q862260,North_America,Canada_National_Park,Canada,15,7,Kouchibouguac National Park,古什布格瓦克国家公园,en,1969,632,72968,28318,14459,30191,21179,696,21179,7139,53427,1193
+NA_089,Q862265,North_America,Canada_National_Park,Canada,20,7,Mount Revelstoke National Park,勒维斯托克山国家公园,en,1914,630,71685,28873,14224,28588,19672,1326,19672,9201,48447,2594
+NA_090,Q862271,North_America,Canada_National_Park,Canada,20,7,Vuntut National Park,温图特国家公园,en,1994,100673,49412,19432,7654,22326,16245,534,16245,3187,41891,810
+NA_091,Q862285,North_America,Canada_National_Park,Canada,25,8,Gwaii Haanas National Park Reserve and Haida Heritage Site,瓜伊哈纳斯国家公园保留地和海达文物古迹,en,1996,16379,110600,47913,17558,45129,40176,1299,40176,7737,90260,2438
+NA_092,Q862318,North_America,Canada_National_Park,Canada,19,7,Ukkusiksalik National Park,乌库什沙里克国家公园,en,2014,555516422,50676,20018,8603,22055,11988,950,11988,8030,33616,2202
+NA_093,Q1122878,North_America,Canada_National_Park,Canada,20,7,Prince Albert National Park,阿尔伯特王子国家公园,en,1927,617,91419,29643,17269,44507,23845,849,23845,5798,74302,1990
+NA_094,Q1153938,North_America,Canada_National_Park,Canada,18,7,Point Pelee National Park,皮利角国家公园,en,1918,636,209280,75270,38684,95326,64832,1860,64832,10438,183230,3726
+NA_095,Q1161253,North_America,Canada_National_Park,Canada,32,8,Glacier National Park (Canada),冰川國家公園 (加拿大),en,1886,622,183110,70486,35592,77032,51584,4027,51584,18902,134952,7953
+NA_096,Q1314367,North_America,Canada_National_Park,Canada,17,7,Prince Edward Island National Park,爱德华王子岛国家公园,en,1937,635,87742,34216,14723,38803,26081,1357,26081,8135,64301,2963
+NA_097,Q1327341,North_America,Canada_National_Park,Canada,29,8,Quttinirpaaq National Park,库蒂尼尔帕克国家公园,en,1988,13396,196035,76516,32283,87236,60394,1360,60394,16122,153083,1360
+NA_098,Q1331433,North_America,Canada_National_Park,Canada,20,7,Elk Island National Park,马鹿岛国家公园,en,1913,634,173183,60935,30292,81956,54947,21,54947,5988,158469,21
+NA_099,Q1422693,North_America,Canada_National_Park,Canada,21,7,Terra Nova National Park,特拉诺瓦国家公园,en,1957,18668,53275,24191,9792,19292,18666,805,18666,5525,42936,805
+NA_100,Q1437338,North_America,Canada_National_Park,Canada,18,7,Forillon National Park,福里永国家公园,en,1974,18534,121483,42446,22718,56319,24127,1219,24127,18319,60428,2127
+NA_101,Q1474238,North_America,Canada_National_Park,Canada,19,7,Fundy National Park,芬迪国家公园,en,1948,633,129016,46440,26811,55765,36549,1018,36549,9891,101773,2197
+NA_102,Q1543598,North_America,Canada_National_Park,Canada,19,7,Grasslands National Park,草原国家公园,en,1981,555516420,140592,47442,24505,68645,38336,1024,38336,9106,113431,2281
+NA_103,Q1638019,North_America,Canada_National_Park,Canada,20,7,Wapusk National Park,瓦普斯克国家公园,en,2010,101586,108502,55790,15589,37123,25087,1139,25087,30703,57803,2387
+NA_104,Q1756401,North_America,Canada_National_Park,Canada,16,7,Pacific Rim National Park Reserve,太平洋沿岸国家公园保留地,en,2001,628,171610,67939,33378,70293,52676,1560,52676,15263,133276,2786
+NA_105,Q4133141,North_America,Canada_National_Park,Canada,8,6,Sable Island National Park Reserve,黑貂岛国家公园保留地,en,2013,555566941,33227,11430,7216,14581,5144,919,5144,6286,22419,2612
+NA_106,Q4293399,North_America,Canada_National_Park,Canada,12,6,Akami−Uapishkᵘ−KakKasuak−Mealy Mountains National Park Reserve,米利山国家公园保留地,en,2015,555621562,9868,8419,287,1162,5988,1077,5988,2431,5988,1947
+NA_107,Q18167998,North_America,Canada_National_Park,Canada,11,7,Qausuittuq National Park,考苏伊图克国家公园,en,2015,555621660,35260,15044,5199,15017,11565,1239,11565,3479,28155,1848
+EU_108,Q1999046,Europe,Europe_National_Park,United Kingdom,22,5,The Broads,布罗兹湿地,en,1988,20577,461042,206622,57128,197292,189163,1513,189163,17459,423922,2611
+EU_109,Q2006345,Europe,Europe_National_Park,Czech Republic,29,9,Podyjí National Park,波迪伊國家公園,cs,1991,344526,176810,68297,25570,82943,8141,273,51802,60156,19440,485
+EU_110,Q2043817,Europe,Europe_National_Park,Czech Republic,25,7,Krkonoše National Park,克爾科諾謝國家公園,cs,1963,67738,194813,74443,27739,92631,15902,359,51914,58541,33219,671
+EU_111,Q2266782,Europe,Europe_National_Park,Norway,16,6,Seiland National Park,塞蘭島國家公園,no,2006,346055,17859,6720,3641,7498,2042,910,1229,4678,6554,1073
+EU_112,Q2469996,Europe,Europe_National_Park,Romania,15,7,Domogled-Valea Cernei National Park,多莫戈爾德-切爾納鄉國家公園,ro,2000,11175,88742,33055,14338,41349,5529,480,21862,27526,16637,555
+EU_113,Q1968993,Europe,Europe_National_Park,Sweden,20,8,Norra Kvill National Park,北克维尔国家公园,sv,1927,6919,34713,13429,6836,14448,2917,693,3348,10512,6400,895
+EU_114,Q1969050,Europe,Europe_National_Park,Spain,25,7,Sierra Nevada National Park (Spain),內華達山脈國家公園,es,1999,555549110,168640,75309,18279,75052,27983,872,24812,47326,61754,1679
+EU_115,Q48567,Europe,Europe_National_Park,Spain,32,9,Picos de Europa National Park,歐羅巴山國家公園,es,1918,71213,157433,74995,21629,60809,32145,1925,13486,42850,67786,3708
+EU_116,Q82371,Europe,Europe_National_Park,Romania,16,7,Semenic-Caraș Gorge National Park,塞梅尼克-卡拉什峽谷國家公園,ro,2000,81224,37841,15139,5596,17106,2579,816,8389,12560,6520,970
+EU_117,Q83397,Europe,Europe_National_Park,Switzerland,37,8,Swiss National Park,瑞士国家公园,de,1914,915,223343,78581,38713,106049,29134,1648,25543,49447,78971,3681
+EU_118,Q2600427,Europe,Europe_National_Park,France,23,7,Calanques National Park,蔚藍海岸國家公園,fr,2012,555559618,402043,170964,52073,179006,79580,3779,40944,91384,170888,6675
+EU_119,Q3491338,Europe,Europe_National_Park,Czech Republic,15,5,,捷克瑞士國家公園,cs,2000,344525,325374,111911,42084,171379,0,771,92098,111911,0,1512
+EU_120,Q6870388,Europe,Europe_National_Park,Poland,33,8,Białowieża National Park,比亞沃維耶扎國家公園,pl,1932,854,751981,234111,135120,382750,31476,1104,137908,202635,76311,2290
+EU_121,Q464942,Europe,Europe_National_Park,Spain,50,9,Garajonay National Park,加拉霍奈国家公园,es,1981,897,349670,114620,60482,174568,23896,1604,53513,90724,57976,3450
+EU_122,Q476446,Europe,Europe_National_Park,France,32,8,Écrins National Park,埃克兰国家公园,fr,1973,659,307884,101921,66406,139557,22220,1117,48309,79701,61332,2394
+EU_123,Q528924,Europe,Europe_National_Park,Norway,22,8,Rago National Park,拉戈國家公園,no,1971,829,31718,11358,6816,13544,3106,246,3599,8252,7714,390
+EU_124,Q463141,Europe,Europe_National_Park,Spain,50,9,Doñana National Park,多尼亞納國家公園,es,1969,389012,1079524,387097,206481,485946,87344,2717,205748,299753,200081,5484
+EU_125,Q241960,Europe,Europe_National_Park,Romania,11,6,Cheile Bicazului-Hășmaș National Park,比卡茲峽谷-赫什馬什國家公園,ro,1990,63612,66540,29826,8918,27796,7863,338,18688,21963,16109,428
+EU_126,Q317225,Europe,Europe_National_Park,Norway,21,8,Øvre Dividal National Park,上迪维河谷国家公园,no,1971,824,36586,13174,7323,16089,4988,293,2745,8186,12827,434
+EU_127,Q358729,Europe,Europe_National_Park,Italy,16,7,Val Grande National Park,格兰德谷国家公园,it,1991,63645,229357,86587,32713,110057,9446,274,47358,77141,23592,274
+EU_128,Q369655,Europe,Europe_National_Park,Austria,27,7,Gesäuse National Park,格索伊瑟國家公園,de,2002,555597879,111241,35571,21586,54084,7087,407,24204,28484,19598,551
+EU_129,Q382227,Europe,Europe_National_Park,Italy,20,6,Gargano National Park,加爾加諾國家公園,it,1991,63641,245398,90073,40921,114404,18799,610,43390,71274,43836,1117
+EU_130,Q119150,Europe,Europe_National_Park,Sweden,22,8,Björnlandet National Park,比约恩兰德国家公园,sv,1991,30731,30677,11800,4593,14284,3886,471,2111,7914,9345,615
+EU_131,Q125085,Europe,Europe_National_Park,Norway,16,6,Lomsdal–Visten National Park,隆斯達爾-維斯登國家公園,no,2009,395341,18133,6189,3357,8587,1926,253,1637,4263,4850,454
+EU_132,Q164798,Europe,Europe_National_Park,Norway,20,8,Folgefonna National Park,福爾格國家公園,no,2005,337525,47321,19252,8860,19209,7788,427,2142,11464,17333,726
+EU_133,Q168372,Europe,Europe_National_Park,Romania,20,8,Nera Gorge-Beușnița National Park,內拉峽谷-貝烏什尼察國家公園,ro,2000,11176,88210,31281,14637,42292,10108,518,16801,21173,23861,613
+EU_134,Q17745939,Europe,Europe_National_Park,Sweden,10,5,Gotska Sandön National Park,哥得兰沙岛国家公园,sv,1909,910,17737,6817,3010,7910,476,850,1067,6341,1047,1091
+EU_135,Q23988114,Europe,Europe_National_Park,Spain,23,8,Caldera de Taburiente National Park,塔武连特山国家公园,es,1954,348789,414033,102134,58521,253378,23519,1517,50922,78615,61893,3372
+EU_136,Q27027158,Europe,Europe_National_Park,Sweden,10,4,,,sv,2018,555639682,12604,6550,1340,4714,0,0,2692,6550,0,0
+EU_137,Q32225934,Europe,Europe_National_Park,Sweden,10,5,Blå Jungfrun National Park,布洛永弗伦国家公园,sv,1926,914,7041,3143,617,3281,597,470,1159,2546,1339,631
+EU_138,Q174250,Europe,Europe_National_Park,France,32,7,Vanoise National Park,瓦努瓦斯国家公园,fr,1963,661,339227,140291,54072,144864,35775,1085,63798,104516,83065,1727
+EU_139,Q182981,Europe,Europe_National_Park,Norway,20,8,Junkerdal National Park,云克达尔国家公园,no,2004,193412,16971,6472,3300,7199,2002,247,1457,4470,5333,321
+EU_140,Q185602,Europe,Europe_National_Park,Norway,21,8,Jostedalsbreen National Park,约斯特谷冰川国家公园,no,1991,40657,69924,28457,12029,29438,11970,1270,2177,16487,28357,1619
+EU_141,Q204931,Europe,Europe_National_Park,Romania,30,8,Retezat National Park,雷泰扎特國家公園,ro,1935,861,212038,65018,40375,106645,12334,1108,41913,52684,42867,1217
+EU_142,Q1028479,Europe,Europe_National_Park,France,22,6,Guadeloupe National Park,瓜德羅普國家公園,fr,1989,147298,92836,32217,17306,43313,10448,513,15336,21769,29073,636
+EU_143,Q1085735,Europe,Europe_National_Park,Italy,22,6,Maiella National Park,馬耶拉國家公園,it,1991,64513,156432,77024,7818,71590,13319,471,50382,63705,29897,739
+EU_144,Q1091068,Europe,Europe_National_Park,Italy,19,7,Asinara National Park,阿西納拉國家公園,it,1997,100839,87635,32178,14272,41185,6311,304,17283,25867,14295,550
+EU_145,Q1109724,Europe,Europe_National_Park,Norway,26,8,Dovrefjell–Sunndalsfjella National Park,多弗勒山-松達爾國家公園,no,2002,827,83997,34215,15008,34774,8564,589,3514,25651,22624,931
+EU_146,Q1470066,Europe,Europe_National_Park,Spain,29,8,Aigüestortes i Estany de Sant Maurici National Park,阿伊魁斯托特斯和聖毛里奇國家公園,es,1955,196014,202112,101961,32611,67540,20412,793,38103,81549,55084,1635
+EU_147,Q1472424,Europe,Europe_National_Park,Norway,21,8,Stabbursdalen National Park,斯塔比什河谷国家公园,no,1970,830,31866,12300,5672,13894,5593,238,2936,6707,14052,316
+EU_148,Q1473702,Europe,Europe_National_Park,Portugal,26,8,Peneda-Gerês National Park,佩內達-格雷斯國家公園,pt,1971,860,567851,247418,81636,238797,89116,2094,78568,158302,176248,3034
+EU_149,Q1111568,Europe,Europe_National_Park,Italy,22,7,Arcipelago Toscano National Park,托斯卡納群島國家公園,it,1996,32674,106783,38001,15987,52795,7374,389,20008,30627,18392,722
+EU_150,Q1140044,Europe,Europe_National_Park,Norway,25,8,Hardangervidda National Park,哈當厄高原國家公園,no,1981,4658,94157,42960,18368,32829,12566,11,11569,30394,30036,11
+EU_151,Q1270469,Europe,Europe_National_Park,Sweden,18,8,Tresticklan National Park,特雷斯蒂克兰国家公园,sv,1996,173013,25188,10615,4614,9959,2979,452,2423,7636,6722,650
+EU_152,Q1325310,Europe,Europe_National_Park,Italy,15,6,Appennino Lucano - Val d'Agri - Lagonegrese National Park,盧卡諾山-瓦爾德阿格里-拉戈內格羅國家公園,it,2007,390444,41096,15749,6545,18802,2409,351,10465,13340,5814,439
+EU_153,Q1480521,Europe,Europe_National_Park,Spain,31,8,Timanfaya National Park,蒂曼法亚国家公园,es,1974,895,938130,334247,148719,455164,83407,2520,129889,250840,191376,6159
+EU_154,Q1505447,Europe,Europe_National_Park,Sweden,26,8,Stora Sjöfallet National Park,大湖瀑布国家公园,sv,1909,3998,104201,40429,16305,47467,16283,683,10993,24146,39296,1043
+EU_155,Q1505461,Europe,Europe_National_Park,Sweden,22,8,Färnebofjärden National Park,费讷布湖国家公园,sv,1998,173014,47240,18939,7569,20732,7182,668,5132,11757,16224,903
+EU_156,Q631183,Europe,Europe_National_Park,Croatia,27,8,Risnjak National Park,里斯尼亞克國家公園,hr,1959,2518,233584,83685,33433,116466,10955,354,58534,72730,33425,724
+EU_157,Q635414,Europe,Europe_National_Park,Italy,23,6,Vesuvius National Park,維蘇威國家公園,it,1991,63646,186991,74257,29533,83201,30144,1211,32588,44113,60104,1993
+EU_158,Q640485,Europe,Europe_National_Park,Sweden,23,8,Djurö National Park,于勒国家公园,sv,1991,3163,23480,10248,3574,9658,3946,631,1132,6302,8854,1033
+EU_159,Q663484,Europe,Europe_National_Park,Romania,17,8,Rodna Mountains National Park,羅德納山脈國家公園,ro,2000,11171,84193,32527,13345,38321,4543,273,21261,27984,7733,363
+EU_160,Q691597,Europe,Europe_National_Park,Sweden,24,8,Sonfjället National Park,松山国家公园,sv,1909,106871,55721,17329,8731,29661,2447,691,9217,14882,6324,967
+EU_161,Q692011,Europe,Europe_National_Park,Sweden,23,8,Padjelanta National Park,帕耶兰塔国家公园,sv,1962,905,72080,28303,12940,30837,7375,553,8042,20928,17111,837
+EU_162,Q696014,Europe,Europe_National_Park,Austria,24,8,Hohe Tauern National Park,高地陶恩國家公園,de,1981,555596205,198352,76893,34542,86917,1792,0,57480,75101,3229,0
+EU_163,Q702566,Europe,Europe_National_Park,Germany,26,8,Saxon Switzerland National Park,萨克森施韦茨国家公园,de,1990,32666,335318,137598,56222,141498,56825,275,44490,80773,119743,701
+EU_164,Q1368807,Europe,Europe_National_Park,France,32,7,Cévennes National Park,塞文国家公园,fr,1970,660,278503,92133,53597,132773,22152,967,41949,69981,58044,1039
+EU_165,Q1391076,Europe,Europe_National_Park,Norway,22,7,Saltfjellet–Svartisen National Park,鹽山-斯瓦蒂森山國家公園,no,1989,18948,41952,16889,6920,18143,3861,337,3457,13028,9769,612
+EU_166,Q1398891,Europe,Europe_National_Park,Sweden,19,8,Store Mosse National Park,大沼泽国家公园,sv,1982,3995,59407,24769,11154,23484,5573,842,8282,19196,12064,1050
+EU_167,Q1420336,Europe,Europe_National_Park,Spain,11,3,Sierra de las Nieves National Park,,es,1989,15761,104326,57854,0,46472,14483,0,40586,43371,19056,0
+EU_168,Q715124,Europe,Europe_National_Park,Spain,55,9,Teide National Park,泰德國家公園,es,1954,389013,519180,189763,96679,232738,72889,2683,62528,116874,179418,5785
+EU_169,Q732723,Europe,Europe_National_Park,Croatia,30,7,Paklenica,帕克萊尼采國家公園,hr,1949,1058,342690,125260,56115,161315,21590,1224,71481,103670,58768,2005
+EU_170,Q580404,Europe,Europe_National_Park,Sweden,26,8,Muddus National Park,穆杜斯國家公園,sv,1942,907,60713,20936,11634,28143,5813,622,5185,15123,14283,866
+EU_171,Q591878,Europe,Europe_National_Park,Croatia,30,8,Northern Velebit National Park,北韋萊比特國家公園,hr,1999,177120,215809,80628,29686,105495,9848,783,56630,70780,24993,1406
+EU_172,Q612901,Europe,Europe_National_Park,Austria,20,6,Thayatal National Park,塔亞河國家公園,de,2000,169111,62009,22305,8507,31197,3471,0,17241,18834,5644,0
+EU_173,Q536703,Europe,Europe_National_Park,Italy,22,7,Arcipelago di La Maddalena National Park,拉馬達萊娜群島國家公園,it,1994,166438,78795,31062,12435,35298,7547,0,13421,23515,20110,0
+EU_174,Q550389,Europe,Europe_National_Park,France,32,7,Réunion National Park,留尼汪国家公园,fr,2007,388669,88335,35787,13363,39185,13277,3056,11176,22510,33311,4269
+EU_175,Q568264,Europe,Europe_National_Park,Romania,16,7,Buila-Vânturarița National Park,布伊拉-文圖拉里察國家公園,ro,2005,196478,52551,25646,5810,21095,4822,205,19817,20824,11394,268
+EU_176,Q569960,Europe,Europe_National_Park,Sweden,25,8,Hamra National Park,哈姆拉國家公園,sv,1909,6916,32402,11868,6108,14426,3001,538,2828,8867,7165,790
+EU_177,Q1520216,Europe,Europe_National_Park,Spain,27,7,Tablas de Daimiel National Park,塔布拉斯德達伊米爾國家公園,es,1973,4750,233934,74461,49053,110420,5908,558,61947,68553,19023,955
+EU_178,Q1530442,Europe,Europe_National_Park,Sweden,23,8,Söderåsen,南山脊国家公园,sv,2001,173015,132537,38946,26255,67336,6959,1338,21612,31987,19401,2335
+EU_179,Q1535042,Europe,Europe_National_Park,France,29,7,Mercantour National Park,梅康圖爾國家公園,fr,1979,664,560661,187395,108045,265221,38566,1110,101155,148829,81781,2209
+EU_180,Q1566469,Europe,Europe_National_Park,Sweden,21,8,Stenshuvud National Park,斯滕斯角國家公園,sv,1986,11826,105342,26188,17337,61817,5507,528,14554,20681,13689,814
+EU_181,Q1568129,Europe,Europe_National_Park,Sweden,21,8,Ängsö National Park,恩斯岛国家公园,sv,1909,4131,26760,10476,4934,11350,3803,602,3070,6673,8742,786
+EU_182,Q1574010,Europe,Europe_National_Park,Croatia,18,5,Mljet National Park,亞姆列特國家公園,hr,1960,2520,162263,66358,19148,76757,5613,329,50527,60745,7925,581
+EU_183,Q1673310,Europe,Europe_National_Park,Sweden,19,8,Töfsingdalen National Park,特夫辛河谷国家公园,sv,1930,913,16755,6513,2606,7636,2264,494,1406,4249,5365,681
+EU_184,Q1425154,Europe,Europe_National_Park,Italy,20,6,Gulf of Orosei and Gennargentu National Park,奥罗塞湾-真纳尔真图山国家公园,it,1998,63647,72845,26216,11987,34642,18,384,17758,26198,44,384
+EU_185,Q1425191,Europe,Europe_National_Park,Italy,21,6,Monti Sibillini National Park,錫比利尼山脈國家公園,it,1993,32671,157872,61409,23011,73452,6561,569,37639,54848,15277,1050
+EU_186,Q1437916,Europe,Europe_National_Park,Norway,17,7,Forollhogna National Park,弗羅霍格納國家公園,no,2001,182889,25072,8585,4711,11776,2223,289,3373,6362,5829,395
+EU_187,Q1438951,Europe,Europe_National_Park,Sweden,23,8,Kosterhavet National Park,科斯特海国家公园,sv,2009,390976,62300,22322,13039,26939,6471,1372,7250,15851,15052,1791
+EU_188,Q1438999,Europe,Europe_National_Park,Italy,27,7,"Abruzzo, Lazio and Molise National Park",阿布魯佐、拉齊奧和莫利塞國家公園,it,1922,719,436133,164552,65178,206403,20122,677,113567,144430,35761,1258
+EU_189,Q1891711,Europe,Europe_National_Park,Italy,24,7,Stelvio National Park,斯泰爾維奧國家公園,it,1935,717,293797,97931,48870,146996,13277,1149,58769,84654,35105,2221
+EU_190,Q1891973,Europe,Europe_National_Park,Sweden,22,8,Haparanda Archipelago National Park,哈帕蘭達群島國家公園,sv,1995,106872,24250,8273,3367,12610,3275,409,2595,4998,7424,689
+EU_191,Q1968721,Europe,Europe_National_Park,Spain,21,8,Cabrera Archipelago Maritime-Terrestrial National Park,卡夫雷拉島國家公園,es,1991,196045,157444,50934,29958,76552,7826,510,31296,43108,18757,903
+EU_192,Q665459,Europe,Europe_National_Park,France,26,7,Guiana Amazonian Park,圭亚那亚马孙森林公园,fr,2007,388667,186347,74327,26522,85498,51722,676,15614,22605,123075,1262
+EU_193,Q666044,Europe,Europe_National_Park,Sweden,24,8,Pieljekaise National Park,皮耶利耶山国家公园,sv,1909,908,17285,7231,2904,7150,2447,483,2000,4784,6071,648
+EU_194,Q680313,Europe,Europe_National_Park,Italy,18,6,Alta Murgia National Park,上穆爾賈國家公園,it,2004,390445,142161,57097,19937,65127,11179,243,36868,45918,24618,243
+EU_195,Q761264,Europe,Europe_National_Park,Sweden,25,8,Fulufjället National Park,菲呂山國家公園,sv,2002,182768,132681,45162,21293,66226,10337,767,13943,34825,26180,1318
+EU_196,Q778921,Europe,Europe_National_Park,Italy,20,7,Aspromonte National Park,阿斯普羅蒙特山國家公園,it,1994,64512,138372,51870,20140,66362,13156,335,30071,38714,26948,552
+EU_197,Q828155,Europe,Europe_National_Park,Croatia,37,8,Krka National Park,克爾卡國家公園,hr,1985,3373,821732,309827,149095,362810,117431,4316,99221,192396,296708,8650
+EU_198,Q738435,Europe,Europe_National_Park,France,33,8,Pyrénées National Park,比利牛斯國家公園,fr,1967,662,184294,71262,30907,82125,15238,2590,23922,56024,34810,4859
+EU_199,Q741610,Europe,Europe_National_Park,Spain,37,9,Ordesa y Monte Perdido National Park,奧爾德薩和佩爾迪多山國家公園,es,1918,893,497313,160940,93605,242768,32934,1572,83708,128006,96771,2987
+EU_200,Q761227,Europe,Europe_National_Park,Sweden,19,8,Garphyttan National Park,加尔普许坦国家公园,sv,1909,6917,21130,8648,3815,8667,2539,496,2596,6109,5750,667
+EU_201,Q945780,Europe,Europe_National_Park,Sweden,35,8,Sarek National Park,薩勒克國家公園,sv,1909,906,403823,161746,73166,168911,58055,1968,36454,103691,141175,3506
+EU_202,Q953092,Europe,Europe_National_Park,Sweden,35,8,Abisko National Park,阿比斯库国家公园,sv,1909,909,204212,81608,35160,87444,27850,2047,13935,53758,65393,3967
+EU_203,Q955861,Europe,Europe_National_Park,Norway,29,8,Rondane National Park,龍達訥國家公園,no,1962,825,144956,52411,28523,64022,17814,631,11642,34597,43543,1139
+EU_204,Q847690,Europe,Europe_National_Park,Italy,37,7,Gran Paradiso National Park,大帕拉迪索國家公園,it,1922,718,636648,230653,102769,303226,62120,1358,113187,168533,129553,2904
+EU_205,Q864799,Europe,Europe_National_Park,Czech Republic,32,8,Šumava National Park,舒馬瓦國家公園,cs,1991,344527,307718,119586,44567,143565,25889,593,58886,93697,58924,1309
+EU_206,Q867361,Europe,Europe_National_Park,Italy,29,7,"Parco Nazionale del Cilento, Vallo di Diano e Alburni",奇倫托和迪亞諾河谷國家公園,it,1991,63637,244093,80311,50634,113148,13833,2169,51066,66478,35139,3376
+EU_207,Q1754183,Europe,Europe_National_Park,Sweden,22,8,Skuleskogen National Park,斯屈勒森林国家公园,sv,1984,3997,82076,30762,13447,37867,8694,603,7783,22068,23750,952
+EU_208,Q1754204,Europe,Europe_National_Park,Sweden,18,8,Vadvetjåkka National Park,瓦德沃山国家公园,sv,1920,912,22044,10638,3266,8140,3160,521,2187,7478,7487,707
+EU_209,Q1761032,Europe,Europe_National_Park,Italy,17,7,Appennino Tosco-Emiliano National Park,亞平寧托斯科-埃米利亞諾國家公園,it,2001,178782,109777,38007,17676,54094,6437,334,20313,31570,15149,625
+EU_210,Q1787671,Europe,Europe_National_Park,Italy,12,6,"Foreste Casentinesi, Monte Falterona, Campigna National Park",卡森蒂诺森林、法尔泰罗纳山、坎皮尼亚国家公园,it,1993,64511,209013,74602,30294,104117,12151,453,52961,62451,27278,453
+EU_211,Q1860450,Europe,Europe_National_Park,Norway,16,7,Rohkunborri National Park,罗昆山国家公园,no,2011,393048,11576,5091,1962,4523,1988,196,988,3103,4184,312
+EU_212,Q1886487,Europe,Europe_National_Park,Italy,17,6,Cinque Terre National Park,五漁村國家公園,it,1999,178784,312000,125960,40372,145668,39328,3452,47299,86632,76991,8896
+EU_213,Q1968939,Europe,Europe_National_Park,Spain,28,9,Monfragüe,蒙弗拉圭國家公園,es,2007,4820,368164,116425,68691,183048,20982,909,70924,95443,49365,1512
+EU_214,Q187592,Europe,Europe_National_Park,Norway,13,4,Sjunkhatten National Park,,no,2010,392918,15661,5300,3317,7044,1840,0,1609,3460,5288,0
+EU_215,Q684121,Europe,Europe_National_Park,Norway,17,5,Ytre Hvaler National Park,,no,2009,392916,18742,6804,4172,7766,2978,0,1712,3826,6843,0
+EU_216,Q1741175,Europe,Europe_National_Park,Norway,14,5,Lierne National Park,,no,2004,193473,9114,3738,1506,3870,1152,0,748,2586,2786,0
+EU_217,Q3368594,Europe,Europe_National_Park,Romania,7,5,,,ro,2000,,51486,17871,7458,26157,0,0,14108,17871,0,0
+EU_218,Q26736078,Europe,Europe_National_Park,Italy,9,5,Pantelleria National Park,,it,2016,555641769,40694,19321,4649,16724,4490,0,9755,14831,6539,0
+EU_219,Q56980144,Europe,Europe_National_Park,Norway,8,4,Lofotodden National Park,,no,2018,555639837,11901,6559,958,4384,2438,0,863,4121,2438,0
+EU_220,Q112032100,Europe,Europe_National_Park,Greece,5,1,,,el,1962,3026,6467,1858,2002,2607,0,0,0,1858,0,0
+EU_221,Q125728403,Europe,Europe_National_Park,Norway,4,1,,,no,2023,,4069,4069,0,0,0,0,4069,4069,0,0
+EU_222,Q1020241,Europe,Europe_National_Park,Norway,27,8,Børgefjell National Park,伯尔格山国家公园,no,1963,823,40225,15757,8787,15681,3587,245,8684,12170,9800,347
+EU_223,Q1025953,Europe,Europe_National_Park,United Kingdom,30,7,Cairngorms National Park,凱恩戈姆山國家公園,en,2003,183408,351143,136727,59019,155397,102881,1623,102881,33846,271637,3832
+EU_224,Q1027914,Europe,Europe_National_Park,Italy,25,7,Gran Sasso and Monti della Laga National Park,大薩索山國家公園,it,1991,63642,233542,87280,34064,112198,1521,1341,64506,85759,3073,2024
+EU_225,Q738428,Europe,Europe_National_Park,Lithuania,27,8,Dzūkija National Park,祖基亞國家公園,lt,1991,31551,68855,26528,8889,33438,6934,548,14124,19594,14914,898
+EU_226,Q743754,Europe,Europe_National_Park,Latvia,33,8,Gauja National Park,高亞國家公園,lv,1973,1678,141886,56528,26905,58453,15773,514,16001,40755,37431,514
+EU_227,Q805409,Europe,Europe_National_Park,Ireland,21,8,Wild Nephin National Park,巴利克羅伊國家公園,en,1998,,25100,16835,1082,7183,12924,211,12924,3911,18049,380
+EU_228,Q268533,Europe,Europe_National_Park,Lithuania,23,6,Žemaitija National Park,薩莫吉提亞國家公園,lt,1991,31554,43767,18260,6720,18787,6568,392,8666,11692,13665,392
+EU_229,Q400200,Europe,Europe_National_Park,Lithuania,31,8,Aukštaitija National Park,奧克什泰蒂亞國家公園,lt,1974,62272,97031,38605,14606,43820,8821,382,21101,29784,20831,382
+EU_230,Q549295,Europe,Europe_National_Park,Latvia,28,7,Rāzna National Park,拉茲納國家公園,lv,2007,181949,35136,11757,6669,16710,3547,310,5318,8210,9022,501
+EU_231,Q607612,Europe,Europe_National_Park,Slovakia,28,8,Poloniny National Park,波洛內尼山國家公園,sk,1997,148026,171885,55029,26560,90296,7832,431,40297,47197,22602,1031
+EU_232,Q958003,Europe,Europe_National_Park,Slovakia,19,7,Veľká Fatra National Park,大法特拉山國家公園,sk,2002,4378,49957,18300,7876,23781,4266,375,11002,14034,10288,564
+EU_233,Q1080683,Europe,Europe_National_Park,Slovakia,42,8,"Tatra National Park, Slovakia",塔特拉山國家公園 (斯洛伐克),sk,1949,1975,250961,82129,44346,124486,24384,13,39029,57745,64759,13
+EU_234,Q1163005,Europe,Europe_National_Park,Slovenia,38,9,Triglav National Park,特里格拉夫国家公园,sl,1981,2517,369343,137150,70735,161458,40937,1745,27378,96213,101964,3896
+EU_235,Q1520511,Europe,Europe_National_Park,Lithuania,23,7,Curonian Spit National Park (Lithuania),庫爾斯沙嘴國家公園,lt,1991,31552,91022,38401,14312,38309,10880,782,12494,27521,20876,1608
+EU_236,Q1539772,Europe,Europe_National_Park,Lithuania,35,8,Trakai Historical National Park,特拉凱歷史國家公園,lt,1992,31553,43343,19000,5829,18514,5554,733,7387,13446,11405,1331
+EU_237,Q1567025,Europe,Europe_National_Park,Slovakia,20,6,Malá Fatra National Park,小法特拉山國家公園,sk,1988,4375,61283,22433,9559,29291,4562,319,14153,17871,11148,520
+EU_238,Q1573866,Europe,Europe_National_Park,Ireland,31,8,Killarney National Park,基拉尼國家公園,en,1932,555539895,308172,138134,52130,117908,83379,2496,83379,54755,193158,4302
+EU_239,Q1351150,Europe,Europe_National_Park,Slovakia,23,7,Slovak Karst National Park,斯洛伐克喀斯特山脈國家公園,sk,2002,4376,51905,17244,8075,26586,3488,358,10874,13756,9462,632
+EU_240,Q1395739,Europe,Europe_National_Park,Latvia,28,7,Ķemeri National Park,基耶梅里國家公園,lv,1997,146748,98424,39843,16338,42243,14037,326,12503,25806,34572,326
+EU_241,Q1507799,Europe,Europe_National_Park,Slovakia,33,8,Slovak Paradise National Park,斯洛伐克天堂國家公園,sk,1988,4377,122552,47940,20240,54372,16346,624,15802,31594,40190,1374
+EU_242,Q1767601,Europe,Europe_National_Park,Slovakia,29,8,Low Tatras National Park,下塔特拉山國家公園,sk,1978,12152,111461,39110,19474,52877,6929,447,26104,32181,16609,850
+EU_243,Q1783680,Europe,Europe_National_Park,Slovakia,25,8,Pieniny National Park (Slovakia),皮耶尼內國家公園 (斯洛伐克),sk,1967,646,71145,24007,11195,35943,4062,324,16432,19945,10774,571
+EU_244,Q1968946,Europe,Europe_National_Park,Slovakia,22,8,Muránska planina National Park,穆蘭平原國家公園,sk,1997,12156,71448,23246,9245,38957,4261,285,15696,18985,11972,411
+NA_245,Q183185,North_America,US_Refuge_Monument_Wilderness,United States,4,3,Canyons of the Ancients National Monument,,en,2000,,152689,50143,30622,71924,48220,0,48220,1923,146999,0
+NA_246,Q188412,North_America,US_Refuge_Monument_Wilderness,United States,8,5,Alibates Flint Quarries National Monument,,en,1965,3333347,53555,20273,11077,22205,16688,0,16688,3585,44528,0
+NA_247,Q264753,North_America,US_Refuge_Monument_Wilderness,United States,9,6,Petroglyph National Monument,,en,1990,373123,124932,48195,23138,53599,42798,0,42798,5397,113407,0
+NA_248,Q374879,North_America,US_Refuge_Monument_Wilderness,United States,11,5,Cedar Breaks National Monument,锡达断层国家保护区,en,1933,1042,148628,45387,27533,75708,40176,743,40176,5211,136139,979
+NA_249,Q386154,North_America,US_Refuge_Monument_Wilderness,United States,6,4,Virgin Islands Coral Reef National Monument,,en,2001,,15169,5824,3047,6298,4905,0,4905,919,12711,0
+NA_250,Q386178,North_America,US_Refuge_Monument_Wilderness,United States,13,5,Jewel Cave National Monument,宝石洞,en,1908,4444404,190782,83774,29885,77123,66418,51,66418,17356,165567,51
+NA_251,Q390945,North_America,US_Refuge_Monument_Wilderness,United States,10,4,Agate Fossil Beds National Monument,,en,1997,3333346,93993,43270,13401,37322,37867,0,37867,5403,81610,0
+NA_252,Q397726,North_America,US_Refuge_Monument_Wilderness,United States,5,4,Agua Fria National Monument,,en,2000,,95249,34502,21418,39329,31422,0,31422,3080,88363,0
+NA_253,Q578439,North_America,US_Refuge_Monument_Wilderness,United States,7,5,Misty Fjords National Monument,,en,1978,13041,66348,32273,5682,28393,26211,0,26211,6062,52564,0
+NA_254,Q614423,North_America,US_Refuge_Monument_Wilderness,United States,9,6,Hovenweep National Monument,,en,1923,369917,153930,55609,27991,70330,50614,0,50614,4995,140805,0
+NA_255,Q623124,North_America,US_Refuge_Monument_Wilderness,United States,5,3,Fort Union National Monument,,en,1956,,96205,36886,17349,41970,33312,0,33312,3574,86313,0
+NA_256,Q635209,North_America,US_Refuge_Monument_Wilderness,United States,9,5,Scotts Bluff National Monument,斯科茨布拉夫國家紀念區,en,1919,,228339,92108,31814,104417,77003,982,77003,15105,189625,1324
+NA_257,Q639000,North_America,US_Refuge_Monument_Wilderness,United States,13,5,Wupatki National Monument,,en,1924,1980,156057,52626,32246,71185,44256,0,44256,8370,134149,0
+NA_258,Q653233,North_America,US_Refuge_Monument_Wilderness,United States,7,3,Vermilion Cliffs National Monument,,en,2000,,200589,81085,28739,90765,68253,0,68253,12832,174582,0
+NA_259,Q661092,North_America,US_Refuge_Monument_Wilderness,United States,8,3,Russell Cave National Monument,,en,1961,21060,73767,24657,17899,31211,22854,0,22854,1803,68691,0
+NA_260,Q662726,North_America,US_Refuge_Monument_Wilderness,United States,9,5,Noatak National Preserve,,en,1978,1008,25572,10094,3945,11533,8344,0,8344,1750,20309,0
+NA_261,Q666664,North_America,US_Refuge_Monument_Wilderness,United States,6,5,Kasha-Katuwe Tent Rocks National Monument,,en,2001,370394,110048,34972,29708,45368,30883,0,30883,4089,98480,0
+NA_262,Q692370,North_America,US_Refuge_Monument_Wilderness,United States,5,3,Hagerman Fossil Beds National Monument,,en,1988,76180,41415,13361,9581,18473,12036,0,12036,1325,36736,0
+NA_263,Q694454,North_America,US_Refuge_Monument_Wilderness,United States,5,3,Hanford Reach National Monument,,en,2000,2871,61540,23342,12755,25443,21818,0,21818,1524,57314,0
+NA_264,Q729965,North_America,US_Refuge_Monument_Wilderness,United States,9,4,Devils Postpile National Monument,,en,1911,22507,346623,126365,66102,154156,114439,0,114439,11926,325345,0
+NA_265,Q786814,North_America,US_Refuge_Monument_Wilderness,United States,15,5,Aztec Ruins National Monument,,en,1923,22587,204451,80141,34389,89921,67870,0,67870,12271,171942,0
+NA_266,Q787425,North_America,US_Refuge_Monument_Wilderness,United States,39,8,Papahānaumokuākea Marine National Monument,帕帕哈瑙莫夸基亞國家海洋保護區,en,2006,220201,580405,264219,73488,242698,227181,2974,227181,37038,479183,5621
+NA_267,Q1035203,North_America,US_Refuge_Monument_Wilderness,United States,8,4,Capulin Volcano National Monument,,en,1916,366746,291643,91208,54221,146214,88170,0,88170,3038,282526,0
+NA_268,Q1111312,North_America,US_Refuge_Monument_Wilderness,United States,9,4,Colorado National Monument,,en,1911,1034,187912,62684,37957,87271,55231,0,55231,7453,169102,0
+NA_269,Q1195839,North_America,US_Refuge_Monument_Wilderness,United States,15,5,Muir Woods National Monument,,en,1908,21052,946182,374778,180097,391307,335853,0,335853,38925,868693,0
+NA_270,Q1226698,North_America,US_Refuge_Monument_Wilderness,United States,15,6,Dinosaur National Monument,恐龙国家纪念公园,en,1915,367886,481202,172397,83330,225475,157452,2557,157452,14945,451141,2557
+NA_271,Q1276829,North_America,US_Refuge_Monument_Wilderness,United States,11,5,Organ Pipe Cactus National Monument,,en,1937,372766,158711,46454,32398,79859,40915,0,40915,5539,140595,0
+NA_272,Q1296201,North_America,US_Refuge_Monument_Wilderness,United States,8,5,Effigy Mounds National Monument,,en,1949,2986,267014,94436,52680,119898,89471,0,89471,4965,254100,0
+NA_273,Q1313033,North_America,US_Refuge_Monument_Wilderness,United States,8,5,Gila Cliff Dwellings National Monument,,en,1907,22590,149937,54068,26184,69685,48219,0,48219,5849,137319,0
+NA_274,Q1324315,North_America,US_Refuge_Monument_Wilderness,United States,8,3,El Malpais National Monument,,en,1987,368210,109230,40093,23178,45959,37168,0,37168,2925,102597,0
+NA_275,Q14706093,North_America,US_Refuge_Monument_Wilderness,United States,4,4,Rio Grande del Norte National Monument,,en,,,35922,16531,6616,12775,12620,0,12620,3911,30705,0
+NA_276,Q17060316,North_America,US_Refuge_Monument_Wilderness,United States,3,3,Organ Mountains–Desert Peaks National Monument,,en,2014,555672181,34747,14287,415,20045,13442,0,13442,845,32813,0
+NA_277,Q18217228,North_America,US_Refuge_Monument_Wilderness,United States,4,4,San Gabriel Mountains National Monument,,en,,,46253,21672,7917,16664,20299,0,20299,1373,43952,0
+NA_278,Q18712585,North_America,US_Refuge_Monument_Wilderness,United States,4,3,Tule Springs Fossil Beds National Monument,,en,,,36814,13824,7859,15131,13176,0,13176,648,35249,0
+NA_279,Q19460700,North_America,US_Refuge_Monument_Wilderness,United States,3,3,Browns Canyon National Monument,,en,2015,,43755,13701,13012,17042,12631,0,12631,1070,40910,0
+NA_280,Q20667768,North_America,US_Refuge_Monument_Wilderness,United States,4,3,Berryessa Snow Mountain National Monument,,en,2015,,36549,15419,7451,13679,14473,0,14473,946,33980,0
+NA_281,Q20710562,North_America,US_Refuge_Monument_Wilderness,United States,4,3,Basin and Range National Monument,,en,,,39842,16413,5814,17615,15368,0,15368,1045,37604,0
+NA_282,Q22829057,North_America,US_Refuge_Monument_Wilderness,United States,4,3,Sand to Snow National Monument,,en,2016,,57952,23858,9969,24125,21231,0,21231,2627,51674,0
+NA_283,Q22927906,North_America,US_Refuge_Monument_Wilderness,United States,5,3,Castle Mountains National Monument,,en,,,28952,10328,6069,12555,9469,0,9469,859,26733,0
+NA_284,Q23017248,North_America,US_Refuge_Monument_Wilderness,United States,4,3,Mojave Trails National Monument,,en,,,31778,11774,7172,12832,10525,0,10525,1249,28672,0
+NA_285,Q26695669,North_America,US_Refuge_Monument_Wilderness,United States,3,3,Katahdin Woods and Waters National Monument,,en,2016,,70233,31129,10992,28112,29983,0,29983,1146,68104,0
+NA_286,Q26898114,North_America,US_Refuge_Monument_Wilderness,United States,4,3,Northeast Canyons and Seamounts Marine National Monument,,en,2016,555624301,49298,15081,6594,27623,13141,0,13141,1940,43445,0
+NA_287,Q28065771,North_America,US_Refuge_Monument_Wilderness,United States,5,3,Bears Ears National Monument,,en,2016,,418376,146335,73585,198456,136917,0,136917,9418,396324,0
+NA_288,Q28065774,North_America,US_Refuge_Monument_Wilderness,United States,4,3,Gold Butte National Monument,,en,2016,,55792,16823,8688,30281,14515,0,14515,2308,49162,0
+NA_289,Q28920023,North_America,US_Refuge_Monument_Wilderness,United States,4,3,Devils Tower National Monument,,en,1906,2988,426842,176094,64256,186492,61884,0,61884,114210,163333,0
+NA_290,Q49472614,North_America,US_Refuge_Monument_Wilderness,United States,2,1,Aniakchak National Monument,,en,,,2582,982,585,1015,982,0,982,0,2582,0
+NA_291,Q33762,North_America,US_Refuge_Monument_Wilderness,United States,8,4,John Day Fossil Beds National Monument,,en,1975,1037,169412,49064,42517,77831,46033,0,46033,3031,148348,0
+NA_292,Q806279,North_America,US_Refuge_Monument_Wilderness,United States,11,5,Bandelier National Monument,,en,1916,1030,289732,111006,54722,124004,101957,0,101957,9049,269453,0
+NA_293,Q942676,North_America,US_Refuge_Monument_Wilderness,United States,3,3,Cascade–Siskiyou National Monument,,en,2000,11111113,38442,12963,7540,17939,10855,0,10855,2108,33287,0
+NA_294,Q964745,North_America,US_Refuge_Monument_Wilderness,United States,25,6,Poverty Point,,en,,,709972,307168,92896,309908,276276,0,276276,30892,649968,0
+NA_295,Q999352,North_America,US_Refuge_Monument_Wilderness,United States,9,5,Buck Island Reef National Monument,,en,1961,1047,67033,27185,12750,27098,24784,0,24784,2401,58093,0
+NA_296,Q1324397,North_America,US_Refuge_Monument_Wilderness,United States,11,5,El Morro National Monument,,en,1906,22589,126248,41276,24989,59983,36443,0,36443,4833,114924,0
+NA_297,Q1332397,North_America,US_Refuge_Monument_Wilderness,United States,8,4,Pipestone National Monument,,en,1937,,130382,51124,18415,60843,46595,0,46595,4529,119930,0
+NA_298,Q1430179,North_America,US_Refuge_Monument_Wilderness,United States,6,3,Florissant Formation,,en,1969,1043,45522,27195,1284,17043,25249,0,25249,1946,40818,0
+NA_299,Q1435779,North_America,US_Refuge_Monument_Wilderness,United States,10,5,Casa Grande Ruins National Monument,,en,1892,22494,227125,90325,39747,97053,83930,0,83930,6395,210352,0
