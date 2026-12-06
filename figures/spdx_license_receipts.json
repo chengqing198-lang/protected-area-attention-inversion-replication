@@ -1,0 +1,67 @@
+{
+  "archived_utc": "2026-12-06T04:04:50.932135Z",
+  "sources": [
+    {
+      "source": "github",
+      "full_name": "yadupokhrel/Chaudhari_Amazon_Hydropower_Nature_Sustainability",
+      "html_url": "https://github.com/yadupokhrel/Chaudhari_Amazon_Hydropower_Nature_Sustainability",
+      "default_branch": "main",
+      "head_commit_sha": "6ec80dca5cce607f7f4167d435b8af451c78a663",
+      "license": {
+        "key": "cc0-1.0",
+        "name": "Creative Commons Zero v1.0 Universal",
+        "spdx_id": "CC0-1.0",
+        "url": "https://api.github.com/licenses/cc0-1.0",
+        "node_id": "MDc6TGljZW5zZTY="
+      }
+    },
+    {
+      "source": "github",
+      "full_name": "chenlinwei311/waste-biomethane-ccs-siting",
+      "html_url": "https://github.com/chenlinwei311/waste-biomethane-ccs-siting",
+      "default_branch": "main",
+      "head_commit_sha": "72eea127ef367ac268bfc9b3388a9952fae4829a",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      }
+    },
+    {
+      "source": "github",
+      "full_name": "prioritizr/wdpar",
+      "html_url": "https://github.com/prioritizr/wdpar",
+      "default_branch": "master",
+      "head_commit_sha": "3a94e12b89da374b656269c374cd67a3b32b6685",
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0",
+        "node_id": "MDc6TGljZW5zZTk="
+      }
+    },
+    {
+      "source": "zenodo",
+      "record_id": "20552549",
+      "doi": "10.5281/zenodo.20552549",
+      "title": "Comprehensive and representative conservation planning for biodiversity of ice-free Antarctica",
+      "publication_date": "2026-06-05",
+      "license": {
+        "id": "gpl-3.0"
+      }
+    },
+    {
+      "source": "zenodo",
+      "record_id": "16677581",
+      "doi": "10.5281/zenodo.16677581",
+      "title": "PNAS: Logging disrupts the ecology of molecules in headwater streams",
+      "publication_date": "2025-08-01",
+      "license": {
+        "id": "cc-by-4.0"
+      }
+    }
+  ]
+}
