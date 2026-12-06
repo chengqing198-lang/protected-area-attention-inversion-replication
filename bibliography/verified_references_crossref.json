@@ -1,0 +1,814 @@
+{
+  "balmford2015": {
+    "doi": "10.1371/journal.pbio.1002074",
+    "http_status": 200,
+    "title": "Walk on the Wild Side: Estimating the Global Magnitude of Visits to Protected Areas",
+    "journal": "PLOS Biology",
+    "year": 2015,
+    "authors": [
+      "Balmford, A.",
+      "Green, J.",
+      "Anderson, M.",
+      "Beresford, J.",
+      "Huang, C."
+    ],
+    "score": 72.9
+  },
+  "chung2018": {
+    "doi": "10.1016/j.ecoser.2018.09.004",
+    "http_status": 200,
+    "title": "Global relationships between biodiversity and nature-based tourism in protected areas",
+    "journal": "Ecosystem Services",
+    "year": 2018,
+    "authors": [
+      "Chung, M.",
+      "Dietz, T.",
+      "Liu, J."
+    ],
+    "score": 65.5
+  },
+  "pimm2014": {
+    "doi": "10.1126/science.1246752",
+    "http_status": 200,
+    "title": "The biodiversity of species and their rates of extinction, distribution, and protection",
+    "journal": "Science",
+    "year": 2014,
+    "authors": [
+      "Pimm, S.",
+      "Jenkins, C.",
+      "Abell, R.",
+      "Brooks, T.",
+      "Gittleman, J."
+    ],
+    "score": 49.8
+  },
+  "joppa2009": {
+    "doi": "10.1371/journal.pone.0008273",
+    "http_status": 200,
+    "title": "High and Far: Biases in the Location of Protected Areas",
+    "journal": "PLoS ONE",
+    "year": 2009,
+    "authors": [
+      "Joppa, L.",
+      "Pfaff, A."
+    ],
+    "score": 72.8
+  },
+  "ladle2016": {
+    "doi": "10.1002/fee.1260",
+    "http_status": 200,
+    "title": "Conservation culturomics",
+    "journal": "Frontiers in Ecology and the Environment",
+    "year": 2016,
+    "authors": [
+      "Ladle, R.",
+      "Correia, R.",
+      "Do, Y.",
+      "Joo, G.",
+      "Malhado, A."
+    ],
+    "score": 42.6
+  },
+  "correia2021": {
+    "doi": "10.1111/cobi.13706",
+    "http_status": 200,
+    "title": "Digital data sources and methods for conservation culturomics",
+    "journal": "Conservation Biology",
+    "year": 2021,
+    "authors": [
+      "Correia, R.",
+      "Ladle, R.",
+      "Jarić, I.",
+      "Malhado, A.",
+      "Mittermeier, J."
+    ],
+    "score": 57.7
+  },
+  "jaric2020": {
+    "doi": "10.1016/j.tree.2020.03.003",
+    "http_status": 200,
+    "title": "iEcology: Harnessing Large Online Resources to Generate Ecological Insights",
+    "journal": "Trends in Ecology &amp; Evolution",
+    "year": 2020,
+    "authors": [
+      "Jarić, I.",
+      "Correia, R.",
+      "Brook, B.",
+      "Buettel, J.",
+      "Courchamp, F."
+    ],
+    "score": 47.2
+  },
+  "mittermeier2021": {
+    "doi": "10.1111/cobi.13702",
+    "http_status": 200,
+    "title": "Using Wikipedia to measure public interest in biodiversity and conservation",
+    "journal": "Conservation Biology",
+    "year": 2021,
+    "authors": [
+      "Mittermeier, J.",
+      "Correia, R.",
+      "Grenyer, R.",
+      "Toivonen, T.",
+      "Roll, U."
+    ],
+    "score": 54.3
+  },
+  "hughes2021": {
+    "doi": "10.1111/ecog.05926",
+    "http_status": 200,
+    "title": "Sampling biases shape our view of the natural world",
+    "journal": "Ecography",
+    "year": 2021,
+    "authors": [
+      "Hughes, A.",
+      "Orr, M.",
+      "Ma, K.",
+      "Costello, M.",
+      "Waller, J."
+    ],
+    "score": 63.4
+  },
+  "callaghan2021": {
+    "doi": "10.1093/biosci/biaa131",
+    "http_status": 200,
+    "title": "Three Frontiers for the Future of Biodiversity Research Using Citizen Science Data",
+    "journal": "BioScience",
+    "year": 2020,
+    "authors": [
+      "Callaghan, C.",
+      "Poore, A.",
+      "Mesaglio, T.",
+      "Moles, A.",
+      "Nakagawa, S."
+    ],
+    "score": 45.9
+  },
+  "wood2013": {
+    "doi": "10.1038/srep02976",
+    "http_status": 200,
+    "title": "Using social media to quantify nature-based tourism and recreation",
+    "journal": "Scientific Reports",
+    "year": 2013,
+    "authors": [
+      "Wood, S.",
+      "Guerry, A.",
+      "Silver, J.",
+      "Lacayo, M."
+    ],
+    "score": 66.7
+  },
+  "hausmann2018": {
+    "doi": "10.1111/conl.12343",
+    "http_status": 200,
+    "title": "Social Media Data Can Be Used to Understand Tourists’ Preferences for Nature‐Based Experiences in Protected Areas",
+    "journal": "Conservation Letters",
+    "year": 2018,
+    "authors": [
+      "Hausmann, A.",
+      "Toivonen, T.",
+      "Slotow, R.",
+      "Tenkanen, H.",
+      "Moilanen, A."
+    ],
+    "score": 67.6
+  },
+  "mu2022": {
+    "doi": "10.1038/s41597-022-01284-8",
+    "http_status": 200,
+    "title": "A global record of annual terrestrial Human Footprint dataset from 2000 to 2018",
+    "journal": "Scientific Data",
+    "year": 2022,
+    "authors": [
+      "Mu, H.",
+      "Li, X.",
+      "Wen, Y.",
+      "Huang, J.",
+      "Du, P."
+    ],
+    "score": 69.4
+  },
+  "weiss2018": {
+    "doi": "10.1038/nature25181",
+    "http_status": 200,
+    "title": "A global map of travel time to cities to assess inequalities in accessibility in 2015",
+    "journal": "Nature",
+    "year": 2018,
+    "authors": [
+      "Weiss, D.",
+      "Nelson, A.",
+      "Gibson, H.",
+      "Temperley, W.",
+      "Peedell, S."
+    ],
+    "score": 45.8
+  },
+  "kummu2018": {
+    "doi": "10.1038/sdata.2018.4",
+    "http_status": 200,
+    "title": "Gridded global datasets for Gross Domestic Product and Human Development Index over 1990–2015",
+    "journal": "Scientific Data",
+    "year": 2018,
+    "authors": [
+      "Kummu, M.",
+      "Taka, M.",
+      "Guillaume, J."
+    ],
+    "score": 82.5
+  },
+  "venter2018": {
+    "doi": "10.1111/cobi.12970",
+    "http_status": 200,
+    "title": "Bias in protected‐area location and its effects on long‐term aspirations of biodiversity conventions",
+    "journal": "Conservation Biology",
+    "year": 2018,
+    "authors": [
+      "Venter, O.",
+      "Magrach, A.",
+      "Outram, N.",
+      "Klein, C.",
+      "Possingham, H."
+    ],
+    "score": 73.4
+  },
+  "albert2018": {
+    "doi": "10.1371/journal.pone.0199149",
+    "http_status": 200,
+    "title": "The twenty most charismatic species",
+    "journal": "PLOS ONE",
+    "year": 2018,
+    "authors": [
+      "Albert, C.",
+      "Luque, G.",
+      "Courchamp, F."
+    ],
+    "score": 59.2
+  },
+  "sinclair2020": {
+    "doi": "10.1016/j.ecoser.2020.101165",
+    "http_status": 200,
+    "title": "Valuing nature-based recreation using a crowdsourced travel cost method: A comparison to onsite survey data and value transfer",
+    "journal": "Ecosystem Services",
+    "year": 2020,
+    "authors": [
+      "Sinclair, M.",
+      "Mayer, M.",
+      "Woltering, M.",
+      "Ghermandi, A."
+    ],
+    "score": 67.1
+  },
+  "xu2019": {
+    "doi": "10.1016/j.tree.2019.05.009",
+    "http_status": 200,
+    "title": "Transforming Protected Area Management in China",
+    "journal": "Trends in Ecology &amp; Evolution",
+    "year": 2019,
+    "authors": [
+      "Xu, W.",
+      "Pimm, S.",
+      "Du, A.",
+      "Su, Y.",
+      "Fan, X."
+    ],
+    "score": 56.6
+  },
+  "schipper2020": {
+    "doi": "10.1111/gcb.14848",
+    "http_status": 200,
+    "title": "Projecting terrestrial biodiversity intactness with GLOBIO 4",
+    "journal": "Global Change Biology",
+    "year": 2020,
+    "authors": [
+      "Schipper, A.",
+      "Hilbers, J.",
+      "Meijer, J.",
+      "Antão, L.",
+      "Benítez‐López, A."
+    ],
+    "score": 35.4
+  },
+  "chape2005": {
+    "doi": "10.1098/rstb.2004.1592",
+    "http_status": 200,
+    "title": "Measuring the extent and effectiveness of protected areas as an indicator for meeting global biodiversity targets",
+    "journal": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+    "year": 2005,
+    "authors": [
+      "Chape, S.",
+      "Harrison, J.",
+      "Spalding, M.",
+      "Lysenko, I."
+    ],
+    "score": 78.3
+  },
+  "palomo2014": {
+    "doi": "10.1093/biosci/bit033",
+    "http_status": 200,
+    "title": "Incorporating the Social–Ecological Approach in Protected Areas in the Anthropocene",
+    "journal": "BioScience",
+    "year": 2014,
+    "authors": [
+      "Palomo, I.",
+      "Montes, C.",
+      "Martín-López, B.",
+      "González, J.",
+      "García-Llorente, M."
+    ],
+    "score": 62.0
+  },
+  "jones2018": {
+    "doi": "10.1126/science.aap9565",
+    "http_status": 200,
+    "title": "One-third of global protected land is under intense human pressure",
+    "journal": "Science",
+    "year": 2018,
+    "authors": [
+      "Jones, K.",
+      "Venter, O.",
+      "Fuller, R.",
+      "Allan, J.",
+      "Maxwell, S."
+    ]
+  },
+  "geldmann2019": {
+    "doi": "10.1073/pnas.1908221116",
+    "http_status": 200,
+    "title": "A global-level assessment of the effectiveness of protected areas at resisting anthropogenic pressures",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2019,
+    "authors": [
+      "Geldmann, J.",
+      "Manica, A.",
+      "Burgess, N.",
+      "Coad, L.",
+      "Balmford, A."
+    ]
+  },
+  "maxwell2020": {
+    "doi": "10.1038/s41586-020-2773-z",
+    "http_status": 200,
+    "title": "Area-based conservation in the twenty-first century",
+    "journal": "Nature",
+    "year": 2020,
+    "authors": [
+      "Maxwell, S.",
+      "Cazalis, V.",
+      "Dudley, N.",
+      "Hoffmann, M.",
+      "Rodrigues, A."
+    ]
+  },
+  "xu2017": {
+    "doi": "10.1073/pnas.1620503114",
+    "http_status": 200,
+    "title": "Strengthening protected areas for biodiversity and ecosystem services in China",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2017,
+    "authors": [
+      "Xu, W.",
+      "Xiao, Y.",
+      "Zhang, J.",
+      "Yang, W.",
+      "Zhang, L."
+    ]
+  },
+  "jenkins2013": {
+    "doi": "10.1073/pnas.1302251110",
+    "http_status": 200,
+    "title": "Global patterns of terrestrial vertebrate diversity and conservation",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2013,
+    "authors": [
+      "Jenkins, C.",
+      "Pimm, S.",
+      "Joppa, L."
+    ]
+  },
+  "nelson2019": {
+    "doi": "10.1038/s41597-019-0265-5",
+    "http_status": 200,
+    "title": "A suite of global accessibility indicators",
+    "journal": "Scientific Data",
+    "year": 2019,
+    "authors": [
+      "Nelson, A.",
+      "Weiss, D.",
+      "van Etten, J.",
+      "Cattaneo, A.",
+      "McMenomy, T."
+    ]
+  },
+  "jung2021": {
+    "doi": "10.1038/s41559-021-01528-7",
+    "http_status": 200,
+    "title": "Areas of global importance for conserving terrestrial biodiversity, carbon and water",
+    "journal": "Nature Ecology &amp; Evolution",
+    "year": 2021,
+    "authors": [
+      "Jung, M.",
+      "Arnell, A.",
+      "de Lamo, X.",
+      "García-Rangel, S.",
+      "Lewis, M."
+    ]
+  },
+  "buckley2019": {
+    "doi": "10.1038/s41467-019-12631-6",
+    "http_status": 200,
+    "title": "Economic value of protected areas via visitor mental health",
+    "journal": "Nature Communications",
+    "year": 2019,
+    "authors": [
+      "Buckley, R.",
+      "Brough, P.",
+      "Hague, L.",
+      "Chauvenet, A.",
+      "Fleming, C."
+    ]
+  },
+  "tenkanen2017": {
+    "doi": "10.1038/s41598-017-18007-4",
+    "http_status": 200,
+    "title": "Instagram, Flickr, or Twitter: Assessing the usability of social media data for visitor monitoring in protected areas",
+    "journal": "Scientific Reports",
+    "year": 2017,
+    "authors": [
+      "Tenkanen, H.",
+      "Di Minin, E.",
+      "Heikinheimo, V.",
+      "Hausmann, A.",
+      "Herbst, M."
+    ]
+  },
+  "roll2016": {
+    "doi": "10.1016/j.biocon.2016.03.037",
+    "http_status": 200,
+    "title": "Using Wikipedia page views to explore the cultural importance of global reptiles",
+    "journal": "Biological Conservation",
+    "year": 2016,
+    "authors": [
+      "Roll, U.",
+      "Mittermeier, J.",
+      "Diaz, G.",
+      "Novosolov, M.",
+      "Feldman, A."
+    ]
+  },
+  "mittermeier2019": {
+    "doi": "10.1371/journal.pbio.3000146",
+    "http_status": 200,
+    "title": "A season for all things: Phenological imprints in Wikipedia usage and their relevance to conservation",
+    "journal": "PLOS Biology",
+    "year": 2019,
+    "authors": [
+      "Mittermeier, J.",
+      "Roll, U.",
+      "Matthews, T.",
+      "Grenyer, R."
+    ]
+  },
+  "dicecco2021": {
+    "doi": "10.1093/biosci/biab093",
+    "http_status": 200,
+    "title": "Observing the Observers: How Participants Contribute Data to iNaturalist and Implications for Biodiversity Science",
+    "journal": "BioScience",
+    "year": 2021,
+    "authors": [
+      "Di Cecco, G.",
+      "Barve, V.",
+      "Belitz, M.",
+      "Stucky, B.",
+      "Guralnick, R."
+    ]
+  },
+  "watson2014": {
+    "doi": "10.1038/nature13947",
+    "http_status": 200,
+    "title": "The performance and potential of protected areas",
+    "journal": "Nature",
+    "year": 2014,
+    "authors": [
+      "Watson, J.",
+      "Dudley, N.",
+      "Segan, D.",
+      "Hockings, M."
+    ]
+  },
+  "courchamp2018": {
+    "doi": "10.1371/journal.pbio.2003997",
+    "http_status": 200,
+    "title": "The paradoxical extinction of the most charismatic animals",
+    "journal": "PLOS Biology",
+    "year": 2018,
+    "authors": [
+      "Courchamp, F.",
+      "Jaric, I.",
+      "Albert, C.",
+      "Meinard, Y.",
+      "Ripple, W."
+    ]
+  },
+  "venter2014": {
+    "doi": "10.1371/journal.pbio.1001891",
+    "http_status": 200,
+    "title": "Targeting Global Protected Area Expansion for Imperiled Biodiversity",
+    "journal": "PLoS Biology",
+    "year": 2014,
+    "authors": [
+      "Venter, O.",
+      "Fuller, R.",
+      "Segan, D.",
+      "Carwardine, J.",
+      "Brooks, T."
+    ]
+  },
+  "venter2016": {
+    "doi": "10.1038/ncomms12558",
+    "http_status": 200,
+    "title": "Sixteen years of change in the global terrestrial human footprint and implications for biodiversity conservation",
+    "journal": "Nature Communications",
+    "year": 2016,
+    "authors": [
+      "Venter, O.",
+      "Sanderson, E.",
+      "Magrach, A.",
+      "Allan, J.",
+      "Beher, J."
+    ]
+  },
+  "gaston2008": {
+    "doi": "10.1146/annurev.ecolsys.39.110707.173529",
+    "http_status": 200,
+    "title": "The Ecological Performance of Protected Areas",
+    "journal": "Annual Review of Ecology, Evolution, and Systematics",
+    "year": 2008,
+    "authors": [
+      "Gaston, K.",
+      "Jackson, S.",
+      "Cantú-Salazar, L.",
+      "Cruz-Piñón, G."
+    ]
+  },
+  "cumming2016": {
+    "doi": "10.1016/j.biocon.2016.04.003",
+    "http_status": 200,
+    "title": "Conservation implications of cascading effects among groups of organisms: The alien tree Robinia pseudacacia in the Czech Republic as a case study",
+    "journal": "Biological Conservation",
+    "year": 2016,
+    "authors": [
+      "Reif, J.",
+      "Hanzelka, J.",
+      "Kadlec, T.",
+      "Štrobl, M.",
+      "Hejda, M."
+    ]
+  },
+  "kummu2025_data": {
+    "doi": "10.5281/zenodo.13943886",
+    "http_status": 200,
+    "source": "doi.org",
+    "title": "kummu2025_data"
+  },
+  "china_nnr_data": {
+    "doi": "10.5281/zenodo.14875797",
+    "http_status": 200,
+    "source": "doi.org",
+    "title": "china_nnr_data"
+  },
+  "kummu2025_paper": {
+    "doi": "10.1038/s41597-025-04487-x",
+    "http_status": 200,
+    "title": "Downscaled gridded global dataset for gross domestic product (GDP) per capita PPP over 1990–2022",
+    "journal": "Scientific Data",
+    "year": 2025,
+    "authors": [
+      "Kummu, M.",
+      "Kosonen, M.",
+      "Masoumzadeh Sayyar, S."
+    ]
+  },
+  "millard_wiki": {
+    "doi": "10.1111/cobi.13701",
+    "http_status": 200,
+    "title": "The species awareness index as a conservation culturomics metric for public biodiversity awareness",
+    "journal": "Conservation Biology",
+    "year": 2021,
+    "authors": [
+      "Millard, J.",
+      "Gregory, R.",
+      "Jones, K.",
+      "Freeman, R."
+    ]
+  },
+  "spenceley2021": {
+    "doi": "10.2305/iucn.ch.2021.parks-27-sias.en",
+    "http_status": 200,
+    "title": "Tourism in protected and conserved areas amid the COVID-19 pandemic",
+    "journal": "PARKS",
+    "year": 2021,
+    "authors": [
+      "Spenceley, A.",
+      "McCool, S.",
+      "Newsome, D.",
+      "Báez, A.",
+      "Barborak, J."
+    ]
+  },
+  "bowler2022_geog": {
+    "doi": "10.1016/j.scitotenv.2025.180178",
+    "http_status": 200,
+    "title": "Geographic biases undermine environmental representativeness of European biodiversity data",
+    "journal": "Science of The Total Environment",
+    "year": 2025,
+    "authors": [
+      "García-Roselló, E.",
+      "González-Dacosta, J.",
+      "Lobo, J."
+    ]
+  },
+  "huang2020_china_np": {
+    "doi": "10.1093/nsr/nwac150",
+    "http_status": 200,
+    "title": "Beginning: China's national park system",
+    "journal": "National Science Review",
+    "year": 2022,
+    "authors": [
+      "Zhao, W."
+    ]
+  },
+  "li2020_giant_panda": {
+    "doi": "10.1126/sciadv.abl8637",
+    "http_status": 200,
+    "title": "Landscape-scale giant panda conservation based on metapopulations within China’s national park system",
+    "journal": "Science Advances",
+    "year": 2022,
+    "authors": [
+      "Xu, Y.",
+      "Yang, B.",
+      "Dai, Q.",
+      "Pan, H.",
+      "Zhong, X."
+    ]
+  },
+  "hansen2020_global_pa": {
+    "doi": "10.1038/s41597-019-0214-3",
+    "http_status": 200,
+    "title": "Global humid tropics forest structural condition and forest structural integrity maps",
+    "journal": "Scientific Data",
+    "year": 2019,
+    "authors": [
+      "Hansen, A.",
+      "Barnett, K.",
+      "Jantz, P.",
+      "Phillips, L.",
+      "Goetz, S."
+    ]
+  },
+  "mammola2020_eu": {
+    "doi": "10.1098/rspb.2020.2166",
+    "http_status": 200,
+    "title": "Towards a taxonomically unbiased European Union biodiversity strategy for 2030",
+    "journal": "Proceedings of the Royal Society B: Biological Sciences",
+    "year": 2020,
+    "authors": [
+      "Mammola, S.",
+      "Riccardi, N.",
+      "Prié, V.",
+      "Correia, R.",
+      "Cardoso, P."
+    ]
+  },
+  "mancini2018_flickr": {
+    "doi": "10.1371/journal.pone.0200565",
+    "http_status": 200,
+    "title": "Using social media to quantify spatial and temporal dynamics of nature-based recreational activities",
+    "journal": "PLOS ONE",
+    "year": 2018,
+    "authors": [
+      "Mancini, F.",
+      "Coghill, G.",
+      "Lusseau, D."
+    ]
+  },
+  "wu2011_china_pa": {
+    "doi": "10.1111/cobi.12561",
+    "http_status": 200,
+    "title": "Effectiveness of China's National Forest Protection Program and nature reserves",
+    "journal": "Conservation Biology",
+    "year": 2015,
+    "authors": [
+      "Ren, G.",
+      "Young, S.",
+      "Wang, L.",
+      "Wang, W.",
+      "Long, Y."
+    ]
+  },
+  "zhang2017_china_pa": {
+    "doi": "10.1007/s11356-019-05232-9",
+    "http_status": 200,
+    "title": "Effectiveness of China’s protected areas in reducing deforestation",
+    "journal": "Environmental Science and Pollution Research",
+    "year": 2019,
+    "authors": [
+      "Yang, H.",
+      "Viña, A.",
+      "Winkler, J.",
+      "Chung, M.",
+      "Dou, Y."
+    ]
+  },
+  "wang2020_china_nnr": {
+    "doi": "10.1016/j.cub.2020.09.025",
+    "http_status": 200,
+    "title": "How China expanded its protected areas to conserve biodiversity",
+    "journal": "Current Biology",
+    "year": 2020,
+    "authors": [
+      "Li, B.",
+      "Pimm, S."
+    ]
+  },
+  "obura2023_gbf": {
+    "doi": "10.1016/j.oneear.2022.11.013",
+    "http_status": 200,
+    "title": "Achieving a nature- and people-positive future",
+    "journal": "One Earth",
+    "year": 2022,
+    "authors": [
+      "Obura, D.",
+      "DeClerck, F.",
+      "Verburg, P.",
+      "Gupta, J.",
+      "Abrams, J."
+    ]
+  },
+  "davies2018_charisma": {
+    "doi": "10.1038/s41598-017-09084-6",
+    "http_status": 200,
+    "title": "Taxonomic bias in biodiversity data and societal preferences",
+    "journal": "Scientific Reports",
+    "year": 2017,
+    "authors": [
+      "Troudet, J.",
+      "Grandcolas, P.",
+      "Blin, A.",
+      "Vignes-Lebbe, R.",
+      "Legendre, F."
+    ]
+  },
+  "soga2016_extinction": {
+    "doi": "10.1002/pan3.10118",
+    "http_status": 200,
+    "title": "Extinction of experience: The need to be more specific",
+    "journal": "People and Nature",
+    "year": 2020,
+    "authors": [
+      "Gaston, K.",
+      "Soga, M."
+    ]
+  },
+  "butchart2015_shortfalls": {
+    "doi": "10.1111/conl.12158",
+    "http_status": 200,
+    "title": "Shortfalls and Solutions for Meeting National and Global Conservation Area Targets",
+    "journal": "Conservation Letters",
+    "year": 2015,
+    "authors": [
+      "Butchart, S.",
+      "Clarke, M.",
+      "Smith, R.",
+      "Sykes, R.",
+      "Scharlemann, J."
+    ]
+  },
+  "pringle2017_upgrading": {
+    "doi": "10.1002/fee.2042",
+    "http_status": 200,
+    "title": "Widespread shortfalls in protected area resourcing undermine efforts to conserve biodiversity",
+    "journal": "Frontiers in Ecology and the Environment",
+    "year": 2019,
+    "authors": [
+      "Coad, L.",
+      "Watson, J.",
+      "Geldmann, J.",
+      "Burgess, N.",
+      "Leverington, F."
+    ]
+  },
+  "watson2016_wilderness": {
+    "doi": "10.1016/j.cub.2016.08.049",
+    "http_status": 200,
+    "title": "Catastrophic Declines in Wilderness Areas Undermine Global Environment Targets",
+    "journal": "Current Biology",
+    "year": 2016,
+    "authors": [
+      "Watson, J.",
+      "Shanahan, D.",
+      "Di Marco, M.",
+      "Allan, J.",
+      "Laurance, W."
+    ]
+  }
+}
