@@ -1,13 +1,20 @@
 cff-version: 1.2.0
-message: "Please cite this software and the accompanying study when using the cross-continental protected-area attention dataset, econometric models, or vector figures."
-title: "The Inverted Attention Hierarchy of Protected Areas: replication package"
+message: "Please cite this software and the accompanying study when using the cross-continental protected-area attention dataset, entity-disambiguation models, or vector figures."
+title: "Do cableways mark well-read reserves or famous landscapes in China?: replication package"
 type: software
 authors:
   - family-names: Wang
     given-names: Chenchen
     orcid: "https://orcid.org/0009-0005-4884-3861"
     email: "wangchengzhi22@mails.ucas.ac.cn"
-version: "1.0.0"
-date-released: "2026-12-06"
+version: "1.1.0"
+date-released: "2026-12-07"
 license: MIT
 repository-code: "https://github.com/chengqing198-lang/protected-area-attention-inversion-replication"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24897990"
+    description: "Software Concept DOI (Zenodo)"
+  - type: doi
+    value: "10.5281/zenodo.24891285"
+    description: "Preprint Concept DOI (Zenodo)"

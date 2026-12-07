@@ -1,4 +1,4 @@
-"""Offline integrity verifier for The Inverted Attention Hierarchy of Protected Areas."""
+"""Offline integrity verifier for Do cableways mark well-read reserves or famous landscapes in China?."""
 import csv
 import hashlib
 import json
