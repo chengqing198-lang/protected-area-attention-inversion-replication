@@ -45,3 +45,7 @@ Every main figure (`Fig1`–`Fig4`) will be rendered in three genuinely distinct
 - Exact width: **`159.2 mm` (`6.2677 in`)** matching ISO A4 (`210 mm`) with `25.4 mm` left/right margins.
 - Export: `dpi=600` RGB PNG + `pdf.fonttype=42` pure-vector PDF (zero `bbox_inches="tight"` rescaling; explicit `subplots_adjust` / `GridSpec`).
 - Font ladder: Panel tags **`12.0 pt`** bold; Axis labels & subplot titles **`10.0–10.5 pt`**; Tick labels **`8.5–9.0 pt`**; Direct annotations/legends **`8.0–8.5 pt`**.
+
+## Release v1.1.0 Typography & Order Alignment (2026-12-07)
+
+- Unified all 4 pure-vector 159.20 mm figures to embedded TrueType Times New Roman (`pdf.fonttype = 42`, zero raster bitmaps, `#2B3236` `0.75 pt` spines) and ordered sequentially to match *Do cableways mark well-read reserves or famous landscapes in China?* (`EXHIBIT_REMAP.json`).
